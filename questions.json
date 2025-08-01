@@ -1,0 +1,3097 @@
+[
+  {
+    "id": "q1",
+    "section": 1,
+    "question": "My coach _____ me feedback every game.",
+    "options": ["A) give", "B) gives", "C) giving", "D) given"],
+    "correctAnswer": "B",
+    "hint": "Third person singular in present tense adds -s.",
+    "feedback": {
+      "correct_no_hint": "✅ Great! You remembered that singular subjects like 'coach' take verbs ending in -s.",
+      "correct_hint": "✅ Good use of the hint. Just remember: third-person singular = verb+s in the present.",
+      "incorrect_no_hint": "❌ 'Coach' is singular, so we need 'gives.' In present tense, he/she/it = verb+s.",
+      "incorrect_hint": "❌ Even with the hint, you missed the rule: third-person singular = add -s. Watch out!"
+    },
+    "followUpQuestion": "Why is 'gives' correct?",
+    "followUpOptions": [
+      "A) 'Me' makes the verb singular",
+      "B) 'Coach' is singular, so we add -s",
+      "C) 'Feedback' is uncountable",
+      "D) 'Coach' is doing the giving, so it must be past"
+    ],
+    "followUpAnswer": "B"
+  },
+  {
+    "id": "q2",
+    "section": 1,
+    "question": "My teammates _____ drills every morning.",
+    "options": ["A) run", "B) runs", "C) running", "D) ran"],
+    "correctAnswer": "A",
+    "hint": "Plural subjects take base form verbs in present tense.",
+    "feedback": {
+      "correct_no_hint": "✅ Excellent! 'Teammates' is plural, so we use the base form 'run.'",
+      "correct_hint": "✅ Great! You used the hint to remember that plural nouns use base verb forms.",
+      "incorrect_no_hint": "❌ Oops! 'Teammates' is plural — don't add -s. Save -s for singular subjects.",
+      "incorrect_hint": "❌ Even with the hint, you chose wrong. Try to identify the number (singular/plural) first."
+    },
+    "followUpQuestion": "Why is 'run' correct?",
+    "followUpOptions": [
+      "A) Because 'morning' is singular",
+      "B) Because 'teammates' is plural",
+      "C) Because drills happen often",
+      "D) Because 'run' is past tense"
+    ],
+    "followUpAnswer": "B"
+  },
+  {
+    "id": "q3",
+    "section": 1,
+    "question": "Each of the players _____ a different warm-up routine.",
+    "options": ["A) has", "B) have", "C) having", "D) had"],
+    "correctAnswer": "A",
+    "hint": "'Each' is grammatically singular.",
+    "feedback": {
+      "correct_no_hint": "✅ Nicely done! 'Each' takes a singular verb like 'has.'",
+      "correct_hint": "✅ Great job using the hint — 'Each' is always singular!",
+      "incorrect_no_hint": "❌ Be careful — 'each' sounds plural but is singular in grammar.",
+      "incorrect_hint": "❌ Even with the hint, you missed that 'each' always uses singular verbs."
+    },
+    "followUpQuestion": "Why is 'has' correct?",
+    "followUpOptions": [
+      "A) Because 'players' is plural",
+      "B) Because 'routine' is singular",
+      "C) Because 'each' makes the subject singular",
+      "D) Because this is about habits"
+    ],
+    "followUpAnswer": "C"
+  },
+  {
+    "id": "q4",
+    "section": 1,
+    "question": "The player and the coach _____ discussing strategy.",
+    "options": ["A) is", "B) are", "C) was", "D) has been"],
+    "correctAnswer": "B",
+    "hint": "Two subjects joined by 'and' = plural.",
+    "feedback": {
+      "correct_no_hint": "✅ Nice! 'Player and coach' form a compound subject — plural.",
+      "correct_hint": "✅ Well done! You used the hint well — 'and' makes it plural.",
+      "incorrect_no_hint": "❌ Remember, if two people do something together, the verb is plural — 'are.'",
+      "incorrect_hint": "❌ Even after the hint, you chose a singular verb. Try pairing the subjects next time."
+    },
+    "followUpQuestion": "Why is 'are' correct?",
+    "followUpOptions": [
+      "A) Because 'discussing' is plural",
+      "B) Because there are two people doing the action",
+      "C) Because 'strategy' is a long word",
+      "D) Because it's in past tense"
+    ],
+    "followUpAnswer": "B"
+  },
+  {
+    "id": "q5",
+    "section": 1,
+    "question": "On the bench _____ a towel and a water bottle.",
+    "options": ["A) sits", "B) sit", "C) is sitting", "D) was sitting"],
+    "correctAnswer": "B",
+    "hint": "The real subject is 'a towel and a water bottle' — plural.",
+    "feedback": {
+      "correct_no_hint": "✅ Excellent! You looked beyond the prepositional phrase to find the plural subject.",
+      "correct_hint": "✅ Great! You followed the hint and matched the verb to the actual subject.",
+      "incorrect_no_hint": "❌ Watch out — 'on the bench' is not the subject. 'Towel and water bottle' are plural.",
+      "incorrect_hint": "❌ Even with a hint, you chose wrong. Always find the subject after the phrase."
+    },
+    "followUpQuestion": "Why is 'sit' correct?",
+    "followUpOptions": [
+      "A) Because 'bench' is the subject",
+      "B) Because 'towel and water bottle' are plural",
+      "C) Because 'on' makes it plural",
+      "D) Because 'bench' is uncountable"
+    ],
+    "followUpAnswer": "B"
+  },
+  {
+    "id": "q6",
+    "section": 1,
+    "question": "There _____ many reasons to warm up properly.",
+    "options": ["A) is", "B) are", "C) was", "D) has been"],
+    "correctAnswer": "B",
+    "hint": "Look at the noun after the verb to decide.",
+    "feedback": {
+      "correct_no_hint": "✅ Perfect! You saw that 'reasons' is plural — use 'are.'",
+      "correct_hint": "✅ Nice job using the hint to focus on the right noun.",
+      "incorrect_no_hint": "❌ 'Reasons' is plural. Use 'are' — not 'is.'",
+      "incorrect_hint": "❌ Even with help, you missed it. Always match to the real subject after 'there.'"
+    },
+    "followUpQuestion": "Why is 'are' correct?",
+    "followUpOptions": [
+      "A) Because 'there' is plural",
+      "B) Because 'reasons' is plural",
+      "C) Because 'warm up' is in the sentence",
+      "D) Because it’s a habit"
+    ],
+    "followUpAnswer": "B"
+  },
+  {
+    "id": "q7",
+    "section": 1,
+    "question": "The group of players _____ ready for practice.",
+    "options": ["A) is", "B) are", "C) were", "D) be"],
+    "correctAnswer": "A",
+    "hint": "A group is considered singular unless acting as individuals.",
+    "feedback": {
+      "correct_no_hint": "✅ Great! 'Group' is singular — use 'is'.",
+      "correct_hint": "✅ Nice use of the hint! Even if 'players' is plural, the subject is 'group'.",
+      "incorrect_no_hint": "❌ 'Group' is singular — don’t let 'players' trick you.",
+      "incorrect_hint": "❌ Even with the hint, you didn’t focus on the main subject: 'group'."
+    },
+    "followUpQuestion": "Why is 'is' correct?",
+    "followUpOptions": [
+      "A) Because 'players' is plural",
+      "B) Because 'group' is the actual subject and it's singular",
+      "C) Because it sounds better",
+      "D) Because 'ready' is singular"
+    ],
+    "followUpAnswer": "B"
+  },
+  {
+    "id": "q8",
+    "section": 1,
+    "question": "Neither the coach nor the players _____ happy with the result.",
+    "options": ["A) was", "B) is", "C) are", "D) be"],
+    "correctAnswer": "C",
+    "hint": "When subjects are joined with 'neither...nor', the verb agrees with the nearer subject.",
+    "feedback": {
+      "correct_no_hint": "✅ Excellent! 'Players' is plural and closer to the verb, so we use 'are'.",
+      "correct_hint": "✅ Right! 'Players' comes second and is plural — verb must match.",
+      "incorrect_no_hint": "❌ Remember the verb matches the closer subject: 'players' — so use 'are'.",
+      "incorrect_hint": "❌ Even with a hint, you didn’t match the verb to the nearest subject."
+    },
+    "followUpQuestion": "Why is 'are' correct?",
+    "followUpOptions": [
+      "A) Because 'coach' is singular",
+      "B) Because 'nor' always takes 'are'",
+      "C) Because 'players' is closer to the verb and plural",
+      "D) Because 'happy' is plural"
+    ],
+    "followUpAnswer": "C"
+  },
+  {
+    "id": "q9",
+    "section": 1,
+    "question": "Each of the books _____ a different cover.",
+    "options": ["A) has", "B) have", "C) had", "D) having"],
+    "correctAnswer": "A",
+    "hint": "'Each' makes the subject singular.",
+    "feedback": {
+      "correct_no_hint": "✅ Correct! 'Each' is singular even if followed by a plural noun.",
+      "correct_hint": "✅ Good job! The verb must agree with 'each' — not 'books'.",
+      "incorrect_no_hint": "❌ The subject is 'each', not 'books'. Use singular verb.",
+      "incorrect_hint": "❌ Even with the hint, remember 'each' = singular."
+    },
+    "followUpQuestion": "Why is 'has' correct?",
+    "followUpOptions": [
+      "A) Because 'books' is plural",
+      "B) Because 'cover' is singular",
+      "C) Because 'each' is singular",
+      "D) Because it’s present tense"
+    ],
+    "followUpAnswer": "C"
+  },
+  {
+    "id": "q10",
+    "section": 1,
+    "question": "One of the players _____ injured during practice.",
+    "options": ["A) were", "B) was", "C) are", "D) be"],
+    "correctAnswer": "B",
+    "hint": "The subject is 'one', not 'players'.",
+    "feedback": {
+      "correct_no_hint": "✅ Correct! 'One' is singular — use 'was'.",
+      "correct_hint": "✅ Nice! You used the hint and spotted that 'one' is singular.",
+      "incorrect_no_hint": "❌ Be careful — 'players' is not the subject. 'One' is!",
+      "incorrect_hint": "❌ Even with help, remember to focus on the true subject."
+    },
+    "followUpQuestion": "Why is 'was' correct?",
+    "followUpOptions": [
+      "A) Because 'players' is plural",
+      "B) Because 'practice' is uncountable",
+      "C) Because 'one' is the subject and is singular",
+      "D) Because it's about the past"
+    ],
+    "followUpAnswer": "C"
+  },
+  {
+    "id": "q11",
+    "section": 2,
+    "question": "1. Choose the complete sentence:",
+    "options": [
+      "A. After the teacher announced the quiz.",
+      "B. The teacher announced the quiz.",
+      "C. When the teacher announced the quiz.",
+      "D. Although the teacher announced the quiz."
+    ],
+    "correctAnswer": "B",
+    "hint": "Remember, a complete sentence needs a subject, a verb, and a complete thought that can stand alone. Look for the option that doesn't start with a word that makes it dependent.",
+    "feedback": {
+      "correct_no_hint": "✅ Correct! This is a complete sentence with a subject, verb, and complete thought.",
+      "correct_hint": "✅ Good job using the hint! You identified the complete sentence.",
+      "incorrect_no_hint": "❌ This is not a complete sentence. Remember to look for a subject, verb, and a complete thought that can stand alone.",
+      "incorrect_hint": "❌ Even with the hint, you missed it. Review what makes a sentence complete."
+    },
+    "followUpQuestion": "Excellent! You identified the complete sentence. Which of the following best describes *why* 'The teacher announced the quiz' is a complete sentence?",
+    "followUpOptions": [
+      "A. It has a subject and a verb.",
+      "B. It expresses a complete thought.",
+      "C. It does not start with a subordinating conjunction.",
+      "D. All of the above."
+    ],
+    "followUpAnswer": "D"
+  },
+  {
+    "id": "q12",
+    "section": 2,
+    "question": "2. Choose the complete sentence:",
+    "options": [
+      "A. Running quickly across the field.",
+      "B. While the players were warming up.",
+      "C. The players warmed up before the game.",
+      "D. Because the players were tired."
+    ],
+    "correctAnswer": "C",
+    "hint": "Look for the option that clearly states who did what, without needing extra information to make sense.",
+    "feedback": {
+      "correct_no_hint": "✅ Correct! This sentence has a subject, a verb, and expresses a complete thought.",
+      "correct_hint": "✅ Good job using the hint! You found the complete sentence.",
+      "incorrect_no_hint": "❌ This is a fragment or dependent clause. A complete sentence must be able to stand alone.",
+      "incorrect_hint": "❌ You still missed it. Remember to look for a standalone statement."
+    },
+    "followUpQuestion": "Correct! 'The players warmed up before the game' is a complete sentence. What are the subject and verb in this sentence?",
+    "followUpOptions": [
+      "A. Subject: players, Verb: warmed up",
+      "B. Subject: game, Verb: warmed up",
+      "C. Subject: field, Verb: running",
+      "D. Subject: tired, Verb: were"
+    ],
+    "followUpAnswer": "A"
+  },
+  {
+    "id": "q13",
+    "section": 2,
+    "question": "3. Choose the complete sentence:",
+    "options": [
+      "A. While she was cooking.",
+      "B. Because it was raining.",
+      "C. He stayed inside and read a book.",
+      "D. Walking across the bridge."
+    ],
+    "correctAnswer": "C",
+    "hint": "Look for a subject, verb, and a complete thought.",
+    "feedback": {
+      "correct_no_hint": "✅ Correct! This sentence has a subject, a verb, and expresses a clear, independent thought.",
+      "correct_hint": "✅ Great! The hint helped you avoid the dependent clause.",
+      "incorrect_no_hint": "❌ The word 'That' at the beginning often signals a dependent clause. This is not a complete sentence.",
+      "incorrect_hint": "❌ Even with the hint, you fell for a dependent clause. Keep practicing identifying independent clauses."
+    },
+    "followUpQuestion": "Why is option C a complete sentence?",
+    "followUpOptions": [
+      "A) It uses 'and'.",
+      "B) It has a verb phrase.",
+      "C) It expresses a full idea with subject and verb.",
+      "D) It starts with 'He'."
+    ],
+    "followUpAnswer": "C"
+  },
+  {
+    "id": "q14",
+    "section": 2,
+    "question": "4. Which one is a sentence fragment?",
+    "options": [
+      "A) The wind blew all night.",
+      "B) If the team wins the game.",
+      "C) She opened the door quickly.",
+      "D) They walked to school."
+    ],
+    "correctAnswer": "B",
+    "hint": "Fragments leave the reader waiting for more information.",
+    "feedback": {
+      "correct_no_hint": "✅ Correct! This is a dependent clause fragment. It starts with 'If', making it incomplete.",
+      "correct_hint": "✅ Good work! The hint helped you spot the fragment.",
+      "incorrect_no_hint": "❌ This is a complete sentence. You're looking for a fragment.",
+      "incorrect_hint": "❌ Even with the hint, you struggled. Fragments can't stand alone."
+    },
+    "followUpQuestion": "Why is 'If the team wins the game' a fragment?",
+    "followUpOptions": [
+      "A) It has no subject.",
+      "B) It’s a dependent clause with no independent clause.",
+      "C) It’s too short to be a sentence.",
+      "D) It ends in a period."
+    ],
+    "followUpAnswer": "B"
+  },
+  {
+    "id": "q15",
+    "section": 2,
+    "question": "5. Identify the complete sentence.",
+    "options": [
+      "A) After the class ended.",
+      "B) She turned off the lights.",
+      "C) While listening to music.",
+      "D) Because the power went out."
+    ],
+    "correctAnswer": "B",
+    "hint": "The sentence must stand alone and express a full idea.",
+    "feedback": {
+      "correct_no_hint": "✅ Correct! This sentence has a subject, a verb, and expresses a complete, independent idea.",
+      "correct_hint": "✅ Excellent! The hint guided you to the complete sentence.",
+      "incorrect_no_hint": "❌ This is a fragment or dependent clause. Remember, a complete sentence must express a full idea.",
+      "incorrect_hint": "❌ You're still struggling with identifying complete sentences. Review dependent clauses and their incompleteness."
+    },
+    "followUpQuestion": "What makes 'She turned off the lights' a sentence?",
+    "followUpOptions": [
+      "A) It has an object.",
+      "B) It begins with a pronoun.",
+      "C) It contains a subject and predicate.",
+      "D) It uses a verb."
+    ],
+    "followUpAnswer": "C"
+  },
+  {
+    "id": "q16",
+    "section": 2,
+    "question": "6. Which of these is a complete sentence?",
+    "options": [
+      "A) Sitting on the porch.",
+      "B) Until the rain stopped.",
+      "C) The baby smiled at her mother.",
+      "D) Because she forgot her homework."
+    ],
+    "correctAnswer": "C",
+    "hint": "A complete sentence has a subject and verb and expresses a full idea.",
+    "feedback": {
+      "correct_no_hint": "✅ Correct! 'The baby' is the subject, 'smiled' is the verb, and it's a complete thought.",
+      "correct_hint": "✅ Great! The hint helped you find the complete sentence.",
+      "incorrect_no_hint": "❌ This is a fragment or dependent clause. A complete sentence must express a full idea independently.",
+      "incorrect_hint": "❌ Even with the hint, you missed it. Look for the option that can stand alone."
+    },
+    "followUpQuestion": "Why is 'The baby smiled at her mother' a complete sentence?",
+    "followUpOptions": [
+      "A) It has a prepositional phrase.",
+      "B) It contains a complete idea.",
+      "C) It starts with 'The'.",
+      "D) It is longer than the others."
+    ],
+    "followUpAnswer": "B"
+  },
+  {
+    "id": "q17",
+    "section": 2,
+    "question": "7. Which of these is a sentence fragment?",
+    "options": [
+      "A) The students studied for their exams.",
+      "B) While the teacher explained the lesson.",
+      "C) She arrived early.",
+      "D) They cleaned the classroom."
+    ],
+    "correctAnswer": "B",
+    "hint": "A dependent clause needs an independent clause to be complete.",
+    "feedback": {
+      "correct_no_hint": "✅ Correct! 'While' makes this a dependent clause, which is a fragment without an independent clause.",
+      "correct_hint": "✅ Good job using the hint! You identified the dependent clause fragment.",
+      "incorrect_no_hint": "❌ This is a complete sentence. You are looking for a fragment.",
+      "incorrect_hint": "❌ You missed it. Remember that 'While' signals a dependent clause that can't stand alone."
+    },
+    "followUpQuestion": "What is missing in 'While the teacher explained the lesson'?",
+    "followUpOptions": [
+      "A) It needs a verb.",
+      "B) It has no subject.",
+      "C) It’s a dependent clause that lacks an independent clause.",
+      "D) It needs a comma."
+    ],
+    "followUpAnswer": "C"
+  },
+  {
+    "id": "q18",
+    "section": 2,
+    "question": "8. Choose the complete sentence.",
+    "options": [
+      "A) When the bell rings.",
+      "B) She will leave after class.",
+      "C) If I have enough time.",
+      "D) Although it is raining."
+    ],
+    "correctAnswer": "B",
+    "hint": "Look for a sentence that can stand alone and express a full thought.",
+    "feedback": {
+      "correct_no_hint": "✅ Correct! 'She' is the subject, 'will leave' is the verb, and it expresses a full idea.",
+      "correct_hint": "✅ Great! The hint led you to the correct, complete sentence.",
+      "incorrect_no_hint": "❌ This is a dependent clause fragment. It needs a main clause to complete its meaning.",
+      "incorrect_hint": "❌ Even with the hint, you're still struggling with dependent clauses. They don't express a full thought."
+    },
+    "followUpQuestion": "Why is 'She will leave after class' a complete sentence?",
+    "followUpOptions": [
+      "A) It has a time clause.",
+      "B) It includes two clauses.",
+      "C) It expresses a full idea independently.",
+      "D) It starts with 'She'."
+    ],
+    "followUpAnswer": "C"
+  },
+  {
+    "id": "q19",
+    "section": 2,
+    "question": "9. Which is NOT a complete sentence?",
+    "options": [
+      "A) We stayed home due to the storm.",
+      "B) Because it was raining.",
+      "C) He turned off his phone.",
+      "D) The dog chased the cat."
+    ],
+    "correctAnswer": "B",
+    "hint": "Look out for dependent clauses that need more to be complete.",
+    "feedback": {
+      "correct_no_hint": "✅ Correct! 'Because' makes this a dependent clause, which is not a complete sentence on its own.",
+      "correct_hint": "✅ Good job using the hint! You identified the fragment.",
+      "incorrect_no_hint": "❌ This is a complete sentence. You are looking for one that is *not* complete.",
+      "incorrect_hint": "❌ You missed it. Remember, 'Because' usually introduces a reason that needs another part of the sentence."
+    },
+    "followUpQuestion": "Why is 'Because it was raining' a fragment?",
+    "followUpOptions": [
+      "A) It’s a prepositional phrase.",
+      "B) It lacks a subject.",
+      "C) It depends on another clause to be complete.",
+      "D) It has a verb tense issue."
+    ],
+    "followUpAnswer": "C"
+  },
+  {
+    "id": "q20",
+    "section": 2,
+    "question": "10. Identify the complete sentence.",
+    "options": [
+      "A) After school.",
+      "B) If he gets here on time.",
+      "C) The baby is sleeping.",
+      "D) While we were shopping."
+    ],
+    "correctAnswer": "C",
+    "hint": "Complete sentences must have subject + verb + full thought.",
+    "feedback": {
+      "correct_no_hint": "✅ Correct! 'The baby' is the subject, 'is sleeping' is the verb, and it forms a complete thought.",
+      "correct_hint": "✅ Excellent! The hint helped you find the complete sentence.",
+      "incorrect_no_hint": "❌ This is a fragment or dependent clause. A complete sentence needs a subject, verb, and a complete thought.",
+      "incorrect_hint": "❌ You're still struggling. Review what constitutes a full, independent thought."
+    },
+    "followUpQuestion": "Why is 'The baby is sleeping' a complete sentence?",
+    "followUpOptions": [
+      "A) It’s long.",
+      "B) It ends with a period.",
+      "C) It contains a complete idea.",
+      "D) It uses present continuous tense."
+    ],
+    "followUpAnswer": "C"
+  },
+  {
+    "id": "q21",
+    "section": 2,
+    "question": "11. Which of the following is a sentence fragment?",
+    "options": [
+      "A) The students arrived early.",
+      "B) When the bell rang.",
+      "C) He made breakfast.",
+      "D) They danced in the rain."
+    ],
+    "correctAnswer": "B",
+    "hint": "A sentence fragment is missing a main clause.",
+    "feedback": {
+      "correct_no_hint": "✅ Correct! This is a dependent clause fragment because 'When' makes it incomplete.",
+      "correct_hint": "✅ Good job using the hint! You correctly identified the fragment.",
+      "incorrect_no_hint": "❌ This is a complete sentence. You're looking for a fragment.",
+      "incorrect_hint": "❌ Even with the hint, you missed it. Remember dependent clauses can't stand alone."
+    },
+    "followUpQuestion": "Why is 'When the bell rang' a sentence fragment?",
+    "followUpOptions": [
+      "A) It has no verb.",
+      "B) It’s a complete sentence.",
+      "C) It’s a dependent clause with no independent clause.",
+      "D) It contains too many commas."
+    ],
+    "followUpAnswer": "C"
+  },
+  {
+    "id": "q22",
+    "section": 2,
+    "question": "12. Identify the complete sentence.",
+    "options": [
+      "A) Before the train arrived.",
+      "B) The cat jumped onto the table.",
+      "C) After running through the rain.",
+      "D) While the teacher spoke."
+    ],
+    "correctAnswer": "B",
+    "hint": "A complete sentence has subject + verb + complete thought.",
+    "feedback": {
+      "correct_no_hint": "✅ Correct! This is a complete sentence with a subject, verb, and a full idea.",
+      "correct_hint": "✅ Good job using the hint! You identified the complete sentence.",
+      "incorrect_no_hint": "❌ This is a fragment or dependent clause. A complete sentence must express a full idea on its own.",
+      "incorrect_hint": "❌ You still missed it. Review dependent clauses and phrases."
+    },
+    "followUpQuestion": "Why is 'The cat jumped onto the table' a complete sentence?",
+    "followUpOptions": [
+      "A) It uses a preposition.",
+      "B) It starts with 'The'.",
+      "C) It includes a dependent clause.",
+      "D) It expresses a full idea on its own."
+    ],
+    "followUpAnswer": "D"
+  },
+  {
+    "id": "q23",
+    "section": 2,
+    "question": "13. Which of the following is NOT a sentence fragment?",
+    "options": [
+      "A) Although it was late.",
+      "B) The sun was shining.",
+      "C) While eating dinner.",
+      "D) Because they forgot the directions."
+    ],
+    "correctAnswer": "B",
+    "hint": "Fragments lack a complete thought.",
+    "feedback": {
+      "correct_no_hint": "✅ Correct! This is a complete sentence with a subject, verb, and full thought.",
+      "correct_hint": "✅ Good job using the hint! You found the complete sentence (not a fragment).",
+      "incorrect_no_hint": "❌ This is a fragment. Remember, you're looking for what is *not* a fragment (i.e., a complete sentence).",
+      "incorrect_hint": "❌ You missed it. Review what makes a complete sentence vs. a fragment."
+    },
+    "followUpQuestion": "What makes 'The sun was shining' a full sentence?",
+    "followUpOptions": [
+      "A) It ends with 'shining'.",
+      "B) It has both a subject and a verb and expresses a complete thought.",
+      "C) It starts with 'The'.",
+      "D) It includes a prepositional phrase."
+    ],
+    "followUpAnswer": "B"
+  },
+  {
+    "id": "q24",
+    "section": 2,
+    "question": "14. Which option below is a fragment?",
+    "options": [
+      "A) He finished the project.",
+      "B) Since the sun had set.",
+      "C) They ran the race.",
+      "D) I studied hard."
+    ],
+    "correctAnswer": "B",
+    "hint": "Look for clauses that can’t stand alone.",
+    "feedback": {
+      "correct_no_hint": "✅ Correct! 'Since' makes this a dependent clause, which is a fragment without a main clause.",
+      "correct_hint": "✅ Good job using the hint! You identified the fragment.",
+      "incorrect_no_hint": "❌ This is a complete sentence. You are looking for a fragment.",
+      "incorrect_hint": "❌ You missed it. Remember, 'Since' signals a dependent clause."
+    },
+    "followUpQuestion": "Why is 'Since the sun had set' not a complete sentence?",
+    "followUpOptions": [
+      "A) It lacks a verb.",
+      "B) It’s a dependent clause that doesn’t finish the idea.",
+      "C) It contains too many subjects.",
+      "D) It’s written in past tense."
+    ],
+    "followUpAnswer": "B"
+  },
+  {
+    "id": "q25",
+    "section": 2,
+    "question": "15. Identify the complete sentence.",
+    "options": [
+      "A) Although he was sick.",
+      "B) She stayed home from work.",
+      "C) Since we were late.",
+      "D) While walking in the rain."
+    ],
+    "correctAnswer": "B",
+    "hint": "Only one of these has a full, independent clause.",
+    "feedback": {
+      "correct_no_hint": "✅ Correct! This is a complete, independent sentence.",
+      "correct_hint": "✅ Great! The hint helped you find the complete sentence.",
+      "incorrect_no_hint": "❌ This is a fragment or dependent clause. You are looking for a complete sentence.",
+      "incorrect_hint": "❌ You missed it. Dependent clauses cannot stand alone."
+    },
+    "followUpQuestion": "Why is 'She stayed home from work' a sentence?",
+    "followUpOptions": [
+      "A) It includes a preposition.",
+      "B) It ends with a noun.",
+      "C) It contains subject and verb and completes a thought.",
+      "D) It has a clause starting with 'while'."
+    ],
+    "followUpAnswer": "C"
+  },
+  {
+    "id": "q26",
+    "section": 2,
+    "question": "16. Which of the following is a complete sentence?",
+    "options": [
+      "A) Until the rain stopped.",
+      "B) The kids played soccer.",
+      "C) While cleaning the house.",
+      "D) After the phone rang."
+    ],
+    "correctAnswer": "B",
+    "hint": "A sentence must include a subject, verb, and a full idea.",
+    "feedback": {
+      "correct_no_hint": "✅ Correct! This is a complete sentence with a subject, verb, and full thought.",
+      "correct_hint": "✅ Great! The hint helped you find the complete sentence.",
+      "incorrect_no_hint": "❌ This is a fragment or dependent clause. You're looking for a complete sentence.",
+      "incorrect_hint": "❌ You missed it. Review what a complete sentence requires."
+    },
+    "followUpQuestion": "Why is 'The kids played soccer' a sentence?",
+    "followUpOptions": [
+      "A) It includes a preposition.",
+      "B) It starts with 'The'.",
+      "C) It has subject + verb + complete thought.",
+      "D) It ends in a noun."
+    ],
+    "followUpAnswer": "C"
+  },
+  {
+    "id": "q27",
+    "section": 2,
+    "question": "17. Identify the sentence fragment.",
+    "options": [
+      "A) She opened the door.",
+      "B) Because the door was locked.",
+      "C) He knocked loudly.",
+      "D) They walked outside."
+    ],
+    "correctAnswer": "B",
+    "hint": "Dependent clauses need a main clause to complete them.",
+    "feedback": {
+      "correct_no_hint": "✅ Correct! 'Because' makes this a dependent clause fragment.",
+      "correct_hint": "✅ Good job using the hint! You identified the fragment.",
+      "incorrect_no_hint": "❌ This is a complete sentence. You're looking for a fragment.",
+      "incorrect_hint": "❌ You missed it. Remember that 'Because' often signals an incomplete thought."
+    },
+    "followUpQuestion": "Why is 'Because the door was locked' a fragment?",
+    "followUpOptions": [
+      "A) It uses 'because'.",
+      "B) It lacks a verb.",
+      "C) It’s dependent and not attached to a full idea.",
+      "D) It ends in a preposition."
+    ],
+    "followUpAnswer": "C"
+  },
+  {
+    "id": "q28",
+    "section": 2,
+    "question": "18. Which is a complete sentence?",
+    "options": [
+      "A) Although he tried his best.",
+      "B) Because she was absent.",
+      "C) He completed his homework.",
+      "D) While waiting for the train."
+    ],
+    "correctAnswer": "C",
+    "hint": "Check if the sentence can stand on its own.",
+    "feedback": {
+      "correct_no_hint": "✅ Correct! This is a complete sentence with a subject, verb, and complete thought.",
+      "correct_hint": "✅ Good job using the hint! You found the complete sentence.",
+      "incorrect_no_hint": "❌ This is a fragment or dependent clause. You're looking for a complete sentence.",
+      "incorrect_hint": "❌ You missed it. Review dependent clauses and phrases."
+    },
+    "followUpQuestion": "Why is 'He completed his homework' a sentence?",
+    "followUpOptions": [
+      "A) It’s a command.",
+      "B) It ends with a period.",
+      "C) It includes an adverb.",
+      "D) It expresses a complete idea."
+    ],
+    "followUpAnswer": "D"
+  },
+  {
+    "id": "q29",
+    "section": 2,
+    "question": "19. Identify the run-on sentence (fused sentence) in the list.",
+    "options": [
+      "A. I enjoy reading, and I love writing.",
+      "B. She sings beautifully she dances gracefully.",
+      "C. Since it was cold, we wore warm coats.",
+      "D. They finished their homework; then they watched TV."
+    ],
+    "correctAnswer": "B",
+    "hint": "No punctuation or conjunction between two independent clauses means it's a fused sentence.",
+    "feedback": {
+      "correct_no_hint": "✅ Correct! Two independent clauses are directly joined without any punctuation.",
+      "correct_hint": "✅ Good job, the hint pointed you to the fused sentence.",
+      "incorrect_no_hint": "❌ This is a fused sentence. Two complete thoughts are just smashed together.",
+      "incorrect_hint": "❌ You're still struggling with identifying fused sentences. Look for two complete sentences without a break."
+    },
+    "followUpQuestion": "How can option B be fixed using a period?",
+    "followUpOptions": [
+      "A) She sings beautifully, she dances gracefully.",
+      "B) She sings beautifully. She dances gracefully.",
+      "C) She sings beautifully and dances gracefully.",
+      "D) While she sings beautifully, she dances gracefully."
+    ],
+    "followUpAnswer": "B"
+  },
+  {
+    "id": "q30",
+    "section": 2,
+    "question": "20. Which sentence contains a comma splice?",
+    "options": [
+      "A. My cat loves to play, my dog prefers to sleep.",
+      "B. My cat loves to play; my dog prefers to sleep.",
+      "C. My cat loves to play, but my dog prefers to sleep.",
+      "D. Although my cat loves to play, my dog prefers to sleep."
+    ],
+    "correctAnswer": "A",
+    "hint": "A comma splice uses only a comma to connect two full sentences.",
+    "feedback": {
+      "correct_no_hint": "✅ Correct! You spotted the comma splice, where a comma incorrectly joins two independent clauses.",
+      "correct_hint": "✅ Excellent use of the hint to find the comma splice.",
+      "incorrect_no_hint": "❌ This is a comma splice. Remember, a comma isn't strong enough on its own.",
+      "incorrect_hint": "❌ You missed it. Remember the rule: comma + FANBOYS or a semicolon for two independent clauses."
+    },
+    "followUpQuestion": "What type of error is shown in option A?",
+    "followUpOptions": [
+      "A) Run-on sentence",
+      "B) Fragment",
+      "C) Comma splice",
+      "D) Grammatical error"
+    ],
+    "followUpAnswer": "C"
+  },
+  {
+    "id": "q31",
+    "section": 2,
+    "question": "21. Choose the option that correctly combines these two independent clauses: 'The team practiced hard. They were ready for the championship.'",
+    "options": [
+      "A. The team practiced hard, they were ready for the championship.",
+      "B. The team practiced hard; they were ready for the championship.",
+      "C. The team practiced hard, so they were ready for the championship.",
+      "D. Both B and C."
+    ],
+    "correctAnswer": "D",
+    "hint": "Consider all the correct methods for joining two independent clauses. There might be more than one correct answer.",
+    "feedback": {
+      "correct_no_hint": "✅ Correct! Both B (semicolon) and C (comma + 'so') are valid ways to combine these clauses.",
+      "correct_hint": "✅ Excellent! The hint helped you identify both correct combining methods.",
+      "incorrect_no_hint": "❌ Option A is a comma splice. Review all valid ways to combine independent clauses.",
+      "incorrect_hint": "❌ You missed that multiple options were correct. Review all methods for combining sentences."
+    },
+    "followUpQuestion": "Excellent! You identified both correct ways to combine the sentences. What kind of relationship does the word 'so' establish between the two clauses?",
+    "followUpOptions": [
+      "A. Contrast",
+      "B. Reason",
+      "C. Result",
+      "D. Time"
+    ],
+    "followUpAnswer": "C"
+  },
+  {
+    "id": "q32",
+    "section": 2,
+    "question": "22. Combine these ideas using a subordinating conjunction, with the independent clause coming first: 'They made several revisions. The committee reviewed the proposal.'",
+    "options": [
+      "A. They made several revisions, after the committee reviewed the proposal.",
+      "B. After the committee reviewed the proposal, they made several revisions.",
+      "C. They made several revisions after the committee reviewed the proposal.",
+      "D. They made several revisions; the committee reviewed the proposal."
+    ],
+    "correctAnswer": "C",
+    "hint": "When the independent clause comes first, no comma is usually needed before the subordinating conjunction.",
+    "feedback": {
+      "correct_no_hint": "✅ Correct! No comma is needed when the independent clause comes before the dependent clause.",
+      "correct_hint": "✅ Excellent! The hint guided you to the correct, comma-free structure.",
+      "incorrect_no_hint": "❌ Option A incorrectly uses a comma. Option B reverses the clause order. Option D uses a semicolon.",
+      "incorrect_hint": "❌ You missed the correct punctuation rule for subordinating conjunctions in this structure."
+    },
+    "followUpQuestion": "Excellent! You correctly combined the ideas with the independent clause first. When is a comma *not* needed with a subordinating conjunction?",
+    "followUpOptions": [
+      "A. When the dependent clause comes first.",
+      "B. When the independent clause comes first.",
+      "C. When the clauses are very short.",
+      "D. When the conjunction is 'and'."
+    ],
+    "followUpAnswer": "B"
+  },
+  {
+    "id": "q33",
+    "section": 2,
+    "question": "23. Which sentence correctly uses a coordinating conjunction to show *contrast* between two independent clauses?",
+    "options": [
+      "A. He wanted to go to the party, and he had to study.",
+      "B. He wanted to go to the party, but he had to study.",
+      "C. He wanted to go to the party, so he had to study.",
+      "D. He wanted to go to the party, for he had to study."
+    ],
+    "correctAnswer": "B",
+    "hint": "Recall the meanings of the FANBOYS conjunctions. Which one indicates opposition or difference?",
+    "feedback": {
+      "correct_no_hint": "✅ Correct! 'But' clearly indicates a contrast.",
+      "correct_hint": "✅ Good job using the hint to pick the right conjunction for contrast.",
+      "incorrect_no_hint": "❌ You needed a conjunction that shows contrast, like 'but' or 'yet'.",
+      "incorrect_hint": "❌ You picked the wrong FANBOYS. Review what each FANBOYS means."
+    },
+    "followUpQuestion": "Perfect! You chose the conjunction that shows contrast. If you wanted to show a *reason*, which FANBOYS would you use?",
+    "followUpOptions": [
+      "A. Or",
+      "B. Yet",
+      "C. For",
+      "D. Nor"
+    ],
+    "followUpAnswer": "C"
+  },
+  {
+    "id": "q34",
+    "section": 2,
+    "question": "24. Which option correctly fixes the comma splice: 'The dog barked loudly, the cat ran away.'",
+    "options": [
+      "A. The dog barked loudly the cat ran away.",
+      "B. The dog barked loudly. The cat ran away.",
+      "C. The dog barked loudly; the cat ran away.",
+      "D. Both B and C."
+    ],
+    "correctAnswer": "D",
+    "hint": "Both a period and a semicolon can correctly separate two closely related independent clauses.",
+    "feedback": {
+      "correct_no_hint": "✅ Correct! Both a period and a semicolon are valid ways to fix this comma splice.",
+      "correct_hint": "✅ Great! The hint led you to recognize both correct fixes.",
+      "incorrect_no_hint": "❌ Option A is a run-on. Remember, you have multiple ways to fix a comma splice, not just one.",
+      "incorrect_hint": "❌ You missed that multiple options were correct. Review all methods for fixing comma splices."
+    },
+    "followUpQuestion": "Great job! You identified multiple correct ways to fix the comma splice. What is the main difference in meaning or emphasis between using a period versus a semicolon?",
+    "followUpOptions": [
+      "A. A period is for unrelated ideas, a semicolon for related ones.",
+      "B. A period creates a stronger pause, a semicolon a weaker one.",
+      "C. A period separates ideas completely, a semicolon implies a closer connection.",
+      "D. There is no difference in meaning."
+    ],
+    "followUpAnswer": "C"
+  },
+  {
+    "id": "q35",
+    "section": 2,
+    "question": "25. Which sentence correctly fixes the run-on sentence 'The weather was cold the children played indoors.' using a comma and a coordinating conjunction?",
+    "options": [
+      "A. The weather was cold. The children played indoors.",
+      "B. The weather was cold; the children played indoors.",
+      "C. The weather was cold, so the children played indoors.",
+      "D. Although the weather was cold, the children played indoors."
+    ],
+    "correctAnswer": "C",
+    "hint": "You need a FANBOYS conjunction that logically connects the two ideas, showing a relationship like cause/effect or addition.",
+    "feedback": {
+      "correct_no_hint": "✅ Correct! 'So' shows the result of the cold weather on the children's play.",
+      "correct_hint": "✅ Great! The hint helped you choose the right conjunction and punctuation.",
+      "incorrect_no_hint": "❌ You needed to use a comma AND a coordinating conjunction to show the relationship.",
+      "incorrect_hint": "❌ You picked the wrong fix or missed the coordinating conjunction rule."
+    },
+    "followUpQuestion": "Correct! You fixed the run-on using a comma and coordinating conjunction. If you wanted to show a *contrast* instead of a result, which FANBOYS would you use?",
+    "followUpCorrectOptions": [
+      "A. And",
+      "B. But",
+      "C. Or",
+      "D. For"
+    ],
+    "followUpCorrectAnswer": "B",
+    "followUpIncorrect": "You picked the wrong type of conjunction. Review coordinating conjunctions for cause and effect."
+  },
+  {
+    "id": "q36",
+    "section": 2,
+    "question": "26. Consider the comma splice: 'The presentation was long, many attendees left early.' Which option offers the *most concise* and correct fix?",
+    "options": [
+      "A. The presentation was long. Many attendees left early.",
+      "B. The presentation was long; many attendees left early.",
+      "C. The presentation was long, and many attendees left early.",
+      "D. Because the presentation was long, many attendees left early."
+    ],
+    "correctAnswer": "A",
+    "hint": "Conciseness often means using the simplest correct punctuation when the ideas can stand alone clearly.",
+    "feedback": {
+      "correct_no_hint": "✅ Correct! Separating with a period is the most concise fix.",
+      "correct_hint": "✅ Well done! The hint helped you choose the most concise fix.",
+      "incorrect_no_hint": "❌ Options B, C, and D are correct but less concise than a simple period here.",
+      "incorrect_hint": "❌ You missed the most concise option. Consider simplicity when appropriate."
+    },
+    "followUpQuestion": "Well done! You chose the most concise fix. When is conciseness particularly important in writing?",
+    "followUpOptions": [
+      "A. Only in academic papers.",
+      "B. When you want to impress the reader with long sentences.",
+      "C. To ensure clarity and avoid unnecessary words, especially in formal writing and on tests like the SAT.",
+      "D. Never, longer sentences are always better."
+    ],
+    "followUpAnswer": "C"
+  },
+  {
+    "id": "q37",
+    "section": 3,
+    "question": "1. Each student must bring _____ own calculator to the exam.",
+    "options": [
+      "A. their",
+      "B. his or her",
+      "C. its",
+      "D. our"
+    ],
+    "correctAnswer": "B",
+    "hint": "The antecedent 'Each student' is singular. A pronoun must agree in number with its antecedent.",
+    "explanationCorrect": "Option B, 'his or her,' correctly agrees in number with the singular antecedent 'Each student.' In formal English, indefinite pronouns like 'each' are singular.",
+    "explanationIncorrectA": "Option A, 'their,' is plural and does not agree with the singular antecedent 'Each student.' This is a common pronoun agreement error.",
+    "explanationIncorrectC": "Option C, 'its,' is singular but refers to inanimate objects or animals, not people.",
+    "explanationIncorrectD": "Option D, 'our,' is a plural pronoun that indicates possession by 'we,' which is not the antecedent here.",
+    "followUpCorrect": "Correct! 'His or her' is the best choice for singular indefinite pronouns. What is another way to rephrase the sentence to avoid 'his or her'?",
+    "followUpCorrectOptions": [
+      "A. All students must bring their own calculators to the exam.",
+      "B. Every student must bring their own calculator to the exam.",
+      "C. Each student must bring its own calculator to the exam.",
+      "D. The students must bring his or her own calculator to the exam."
+    ],
+    "followUpCorrectAnswer": "A",
+    "followUpIncorrect": "Review Rule 1 and Rule 3 about singular antecedents and indefinite pronouns in the Pronoun Agreement lesson. Remember that words like 'each' are singular."
+  },
+  {
+    "id": "q38",
+    "section": 3,
+    "question": "2. The scientists presented _____ findings at the conference.",
+    "options": [
+      "A. his",
+      "B. her",
+      "C. its",
+      "D. their"
+    ],
+    "correctAnswer": "D",
+    "hint": "The antecedent 'scientists' is plural. The pronoun must also be plural.",
+    "explanationCorrect": "Option D, 'their,' correctly agrees in number with the plural antecedent 'scientists.' 'Their' is the possessive plural pronoun.",
+    "explanationIncorrectA": "Option A, 'his,' is a singular masculine pronoun and does not agree with the plural 'scientists.'",
+    "explanationIncorrectB": "Option B, 'her,' is a singular feminine pronoun and does not agree with the plural 'scientists.'",
+    "explanationIncorrectC": "Option C, 'its,' is a singular neutral pronoun and does not agree with the plural 'scientists.'",
+    "followUpCorrect": "Excellent! 'Their' is the correct pronoun here. What is the grammatical term for the noun that a pronoun refers back to?",
+    "followUpCorrectOptions": [
+      "A. Subject",
+      "B. Object",
+      "C. Antecedent",
+      "D. Verb"
+    ],
+    "followUpCorrectAnswer": "C",
+    "followUpIncorrect": "Review Rule 2 about plural antecedents in the Pronoun Agreement lesson. Pay attention to whether the noun is singular or plural."
+  },
+  {
+    "id": "q39",
+    "section": 3,
+    "question": "3. Someone left _____ umbrella in the classroom.",
+    "options": [
+      "A. their",
+      "B. his or her",
+      "C. our",
+      "D. its"
+    ],
+    "correctAnswer": "B",
+    "hint": "Indefinite pronouns like 'someone' are always singular in formal English.",
+    "explanationCorrect": "Option B, 'his or her,' correctly agrees with the singular indefinite pronoun 'Someone.' In formal writing, 'someone' requires a singular pronoun.",
+    "explanationIncorrectA": "Option A, 'their,' is plural and does not agree with the singular indefinite pronoun 'Someone.' This is a very common error.",
+    "explanationIncorrectC": "Option C, 'our,' is a plural pronoun that indicates possession by 'we,' which is not the antecedent here.",
+    "explanationIncorrectD": "Option D, 'its,' is singular but refers to inanimate objects or animals, not people.",
+    "followUpCorrect": "Correct! 'His or her' is the appropriate pronoun for 'someone'. Can you name another indefinite pronoun that is always singular?",
+    "followUpCorrectOptions": [
+      "A. Both",
+      "B. Many",
+      "C. Everyone",
+      "D. Several"
+    ],
+    "followUpCorrectAnswer": "C",
+    "followUpIncorrect": "Review Rule 3 about indefinite pronouns in the Pronoun Agreement lesson. Remember which indefinite pronouns are always singular."
+  },
+  {
+    "id": "q40",
+    "section": 3,
+    "question": "4. Both of the proposals received _____ full support from the committee.",
+    "options": [
+      "A. its",
+      "B. his or her",
+      "C. their",
+      "D. our"
+    ],
+    "correctAnswer": "C",
+    "hint": "The indefinite pronoun 'both' is always plural.",
+    "explanationCorrect": "Option C, 'their,' correctly agrees with the plural indefinite pronoun 'Both.' 'Their' is the possessive plural pronoun.",
+    "explanationIncorrectA": "Option A, 'its,' is singular and does not agree with the plural 'Both.'",
+    "explanationIncorrectB": "Option B, 'his or her,' is singular and does not agree with the plural 'Both.'",
+    "explanationIncorrectD": "Option D, 'our,' is a plural pronoun but refers to 'we,' not 'both of the proposals.'",
+    "followUpCorrect": "Excellent! 'Their' is the correct pronoun for 'both'. Can you name another indefinite pronoun that is always plural?",
+    "followUpCorrectOptions": [
+      "A. Each",
+      "B. Few",
+      "C. Nobody",
+      "D. One"
+    ],
+    "followUpCorrectAnswer": "B",
+    "followUpIncorrect": "Review Rule 3 about indefinite pronouns in the Pronoun Agreement lesson. Pay attention to which indefinite pronouns are always plural."
+  },
+  {
+    "id": "q41",
+    "section": 3,
+    "question": "5. The jury reached _____ verdict after hours of deliberation.",
+    "options": [
+      "A. their",
+      "B. its",
+      "C. his or her",
+      "D. them"
+    ],
+    "correctAnswer": "B",
+    "hint": "When a collective noun acts as a single unit, it takes a singular pronoun.",
+    "explanationCorrect": "Option B, 'its,' correctly agrees with the collective noun 'jury' when it is acting as a single, unified body (reaching *one* verdict).",
+    "explanationIncorrectA": "Option A, 'their,' would be used if the members of the jury were acting as individuals (e.g., 'The jury took *their* seats').",
+    "explanationIncorrectC": "Option C, 'his or her,' is used for singular individuals, not collective nouns.",
+    "explanationIncorrectD": "Option D, 'them,' is a plural object pronoun, not a possessive pronoun, and doesn't fit the context.",
+    "followUpCorrect": "Correct! 'Its' is right because the jury acted as a unit. How would the pronoun change if the sentence was 'The jury argued among _____ about the verdict'?",
+    "followUpCorrectOptions": [
+      "A. itself",
+      "B. themselves",
+      "C. himself",
+      "D. itself or themselves"
+    ],
+    "followUpCorrectAnswer": "B",
+    "followUpIncorrect": "Review Rule 4 about collective nouns in the Pronoun Agreement lesson. Remember to consider whether the group is acting as one unit or as separate individuals."
+  },
+  {
+    "id": "q42",
+    "section": 3,
+    "question": "6. The team wore _____ new uniforms for the championship game.",
+    "options": [
+      "A. its",
+      "B. his or her",
+      "C. their",
+      "D. it"
+    ],
+    "correctAnswer": "C",
+    "hint": "When a collective noun refers to the individual members acting separately, it takes a plural pronoun.",
+    "explanationCorrect": "Option C, 'their,' correctly agrees with the collective noun 'team' because the sentence implies that the individual members of the team each wore their own uniform (acting as individuals).",
+    "explanationIncorrectA": "Option A, 'its,' would be used if the team was acting as a single unit (e.g., 'The team celebrated *its* victory').",
+    "explanationIncorrectB": "Option B, 'his or her,' is used for singular individuals, not collective nouns.",
+    "explanationIncorrectD": "Option D, 'it,' is a singular object pronoun, not a possessive pronoun, and doesn't fit the context.",
+    "followUpCorrect": "Excellent! 'Their' is correct because the team members are acting individually. Provide an example where 'team' would take a singular pronoun.",
+    "followUpCorrectOptions": [
+      "A. The team ate their lunch.",
+      "B. The team won its first game.",
+      "C. The team members discussed their strategies.",
+      "D. The team gathered their equipment."
+    ],
+    "followUpCorrectAnswer": "B",
+    "followUpIncorrect": "Review Rule 4 about collective nouns in the Pronoun Agreement lesson. Pay close attention to whether the collective noun is acting as a single unit or as separate individuals."
+  },
+  {
+    "id": "q43",
+    "section": 3,
+    "question": "7. The principal and the superintendent announced _____ decision to the faculty.",
+    "options": [
+      "A. his",
+      "B. her",
+      "C. its",
+      "D. their"
+    ],
+    "correctAnswer": "D",
+    "hint": "When two or more singular antecedents are joined by 'and,' the pronoun is plural.",
+    "explanationCorrect": "Option D, 'their,' correctly agrees with the compound antecedent 'The principal and the superintendent.' When antecedents are joined by 'and,' they form a plural unit.",
+    "explanationIncorrectA": "Option A, 'his,' is singular and does not agree with the plural compound antecedent.",
+    "explanationIncorrectB": "Option B, 'her,' is singular and does not agree with the plural compound antecedent.",
+    "explanationIncorrectC": "Option C, 'its,' is singular and refers to inanimate objects or animals, not people.",
+    "followUpCorrect": "Correct! 'Their' is the right pronoun for a compound antecedent joined by 'and'. What is the rule for pronoun agreement when two antecedents are joined by 'and'?",
+    "followUpCorrectOptions": [
+      "A. The pronoun is always singular.",
+      "B. The pronoun agrees with the closest antecedent.",
+      "C. The pronoun is always plural.",
+      "D. The pronoun agrees with the first antecedent."
+    ],
+    "followUpCorrectAnswer": "C",
+    "followUpIncorrect": "Review Rule 5 about compound antecedents joined by 'and' in the Pronoun Agreement lesson."
+  },
+  {
+    "id": "q44",
+    "section": 3,
+    "question": "8. Neither the students nor the teacher expressed _____ opinion on the new policy.",
+    "options": [
+      "A. their",
+      "B. his or her",
+      "C. its",
+      "D. them"
+    ],
+    "correctAnswer": "B",
+    "hint": "When antecedents are joined by 'or' or 'nor,' the pronoun agrees with the antecedent closest to it.",
+    "explanationCorrect": "Option B, 'his or her,' correctly agrees with the closest antecedent, 'the teacher,' which is singular. Therefore, the pronoun must be singular.",
+    "explanationIncorrectA": "Option A, 'their,' is plural and does not agree with the singular 'teacher.'",
+    "explanationIncorrectC": "Option C, 'its,' is singular but refers to inanimate objects or animals, not people.",
+    "explanationIncorrectD": "Option D, 'them,' is an object pronoun, not a possessive pronoun, and doesn't fit the context.",
+    "followUpCorrect": "Excellent! You applied the 'closest noun' rule correctly. How would the pronoun change if the sentence was 'Neither the teacher nor the student expressed _____ opinion'?",
+    "followUpCorrectOptions": [
+      "A. their",
+      "B. his or her",
+      "C. its",
+      "D. them"
+    ],
+    "followUpCorrectAnswer": "B",
+    "followUpIncorrect": "Review Rule 5 about compound antecedents joined by 'or' or 'nor' in the Pronoun Agreement lesson. Remember to look at the closest noun."
+  },
+  {
+    "id": "q45",
+    "section": 3,
+    "question": "9. Neither the teacher nor the students expressed _____ opinion on the new policy.",
+    "options": [
+      "A. his or her",
+      "B. their",
+      "C. its",
+      "D. him or her"
+    ],
+    "correctAnswer": "B",
+    "hint": "When antecedents are joined by 'or' or 'nor,' the pronoun agrees with the antecedent closest to it.",
+    "explanationCorrect": "Option B, 'their,' correctly agrees with the closest antecedent, 'the students,' which is plural. Therefore, the pronoun must be plural.",
+    "explanationIncorrectA": "Option A, 'his or her,' is singular and does not agree with the plural 'students.'",
+    "explanationIncorrectC": "Option C, 'its,' is singular and refers to inanimate objects or animals, not people.",
+    "explanationIncorrectD": "Option D, 'him or her,' is an object pronoun, not a possessive pronoun, and doesn't fit the context.",
+    "followUpCorrect": "Correct! 'Their' is the right pronoun because 'students' is plural. Why is it important to check the closest noun when 'or' or 'nor' is used?",
+    "followUpCorrectOptions": [
+      "A. It's a trick on the SAT.",
+      "B. It ensures the pronoun agrees in number with the most immediate antecedent.",
+      "C. It makes the sentence longer.",
+      "D. It only applies to collective nouns."
+    ],
+    "followUpCorrectAnswer": "B",
+    "followUpIncorrect": "Review Rule 5 about compound antecedents joined by 'or' or 'nor' in the Pronoun Agreement lesson. This rule is crucial for SAT success."
+  },
+  {
+    "id": "q46",
+    "section": 3,
+    "question": "10. The committee, after reviewing all the individual applications, submitted _____ recommendations to the board.",
+    "options": [
+      "A. its",
+      "B. their",
+      "C. his or her",
+      "D. it"
+    ],
+    "correctAnswer": "B",
+    "hint": "Consider whether the collective noun 'committee' is acting as a single unit or as individual members in this context.",
+    "explanationCorrect": "Option B, 'their,' is correct because the phrase 'after reviewing all the individual applications' indicates that the committee members are acting as individuals. Therefore, the plural pronoun 'their' is appropriate.",
+    "explanationIncorrectA": "Option A, 'its,' would be correct if the committee was acting as a single, unified body (e.g., 'The committee made *its* final decision').",
+    "explanationIncorrectC": "Option C, 'his or her,' is used for singular individuals, not collective nouns.",
+    "explanationIncorrectD": "Option D, 'it,' is a singular object pronoun, not a possessive pronoun, and doesn't fit the context.",
+    "followUpCorrect": "Fantastic! You correctly identified the pronoun. What clue in the sentence tells you the committee is acting as individuals?",
+    "followUpCorrectOptions": [
+      "A. The word 'committee'.",
+      "B. The phrase 'individual applications'.",
+      "C. The word 'board'.",
+      "D. The word 'submitted'."
+    ],
+    "followUpCorrectAnswer": "B",
+    "followUpIncorrect": "This is a tricky case involving collective nouns. Revisit Rule 4 in the Pronoun Agreement lesson and pay close attention to context clues that indicate individual actions within a group."
+  },
+  {
+    "id": "q47",
+    "section": 3,
+    "question": "11. The coach told the players that the decision was final, leaving no room for discussion between the general manager and _____.",
+    "options": [
+      "A. he",
+      "B. him",
+      "C. his",
+      "D. himself"
+    ],
+    "correctAnswer": "B",
+    "hint": "Think about whether the pronoun is the subject or object of the preposition \"between.\"",
+    "explanationCorrect": "Option B, 'him,' is correct because it is the object of the preposition 'between.' In English, pronouns that follow prepositions must be in the object case.",
+    "explanationIncorrectA": "Option A, 'he,' is a subject pronoun and is incorrect as the object of a preposition.",
+    "explanationIncorrectC": "Option C, 'his,' is a possessive pronoun.",
+    "explanationIncorrectD": "Option D, 'himself,' is a reflexive pronoun and is not appropriate here as it refers back to the subject of the clause, which is not the general manager.",
+    "followUpCorrect": "Excellent! You correctly identified the object pronoun. In the sentence \"She gave the ball to him and I,\" which pronoun is incorrect and why?",
+    "followUpCorrectOptions": [
+      "A. \"She\" is incorrect because it's a subject pronoun.",
+      "B. \"Him\" is incorrect because it's an object pronoun.",
+      "C. \"I\" is incorrect because it should be an object pronoun.",
+      "D. \"Ball\" is incorrect because it's a noun."
+    ],
+    "followUpCorrectAnswer": "C",
+    "followUpIncorrect": "Review the difference between subject and object pronouns. Remember pronouns after prepositions are always object pronouns."
+  },
+  {
+    "id": "q48",
+    "section": 3,
+    "question": "12. Despite the challenging defense, it was clear that the best players on the court were Sarah and _____.",
+    "options": [
+      "A. I",
+      "B. me",
+      "C. myself",
+      "D. mine"
+    ],
+    "correctAnswer": "A",
+    "hint": "The pronoun is completing the linking verb \"were\" and refers back to the subject.",
+    "explanationCorrect": "Option A, 'I,' is correct because it is a subject pronoun. When a pronoun follows a linking verb (like 'was' or 'were') and renames the subject, it must be in the subject case. Think of it as \"Sarah was the best player, and I was the best player.\"",
+    "explanationIncorrectB": "Option B, 'me,' is an object pronoun and is incorrect after a linking verb when referring to the subject.",
+    "explanationIncorrectC": "Option C, 'myself,' is a reflexive pronoun and is not appropriate here.",
+    "explanationIncorrectD": "Option D, 'mine,' is a possessive pronoun.",
+    "followUpCorrect": "Correct! This is a tricky one. When is it appropriate to use \"myself\"?",
+    "followUpCorrectOptions": [
+      "A. When referring to someone else.",
+      "B. When the action is directed back to the subject (e.g., \"I hurt myself\").",
+      "C. As the subject of a sentence (e.g., \"Myself went to the store\").",
+      "D. As an object of a preposition (e.g., \"for myself and him\")."
+    ],
+    "followUpCorrectAnswer": "B",
+    "followUpIncorrect": "Review the rules for pronouns after linking verbs. Remember that pronouns renaming the subject must be in the subject case."
+  },
+  {
+    "id": "q49",
+    "section": 3,
+    "question": "13. When the forward passed to the guard, he quickly shot the ball.",
+    "options": [
+      "A. he",
+      "B. the forward",
+      "C. the guard",
+      "D. him"
+    ],
+    "correctAnswer": "C",
+    "hint": "Who quickly shot the ball? The sentence makes it unclear. The SAT often tests clarity.",
+    "explanationCorrect": "Option C, 'the guard,' clarifies the ambiguous pronoun 'he.' Without this change, it's unclear whether 'he' refers to the forward or the guard.",
+    "explanationIncorrectA": "Option A, 'he,' is the original ambiguous pronoun.",
+    "explanationIncorrectB": "Option B, 'the forward,' would mean the forward shot, which is a possible meaning, but 'the guard' is also possible, leading to ambiguity. The best answer eliminates the ambiguity.",
+    "explanationIncorrectD": "Option D, 'him,' is an object pronoun and cannot be the subject of the clause.",
+    "followUpCorrect": "Excellent! Eliminating ambiguity is crucial on the SAT. What is the main problem with an ambiguous pronoun?",
+    "followUpCorrectOptions": [
+      "A. It makes the sentence too long.",
+      "B. It confuses the reader about who or what the pronoun refers to.",
+      "C. It always indicates a grammatical error.",
+      "D. It is only a problem in informal writing."
+    ],
+    "followUpCorrectAnswer": "B",
+    "followUpIncorrect": "Focus on making sure pronouns have a clear and unmistakable antecedent. If there are two possible nouns, the pronoun is ambiguous."
+  },
+  {
+    "id": "q50",
+    "section": 3,
+    "question": "14. The coach informed the team that they needed to improve their defense, which was a good idea.",
+    "options": [
+      "A. which",
+      "B. this idea",
+      "C. improving their defense",
+      "D. and this"
+    ],
+    "correctAnswer": "C",
+    "hint": "What was a \"good idea\"? The pronoun \"which\" refers to the entire preceding clause, making it vague.",
+    "explanationCorrect": "Option C, 'improving their defense,' clearly states what was a good idea, eliminating the vague reference of 'which' to the entire preceding clause.",
+    "explanationIncorrectA": "Option A, 'which,' creates a vague reference; it's unclear if 'which' refers to the coach informing the team, the team needing to improve, or the defense itself.",
+    "explanationIncorrectB": "Option B, 'this idea,' is better but still relies on context to fully understand 'this idea.' 'Improving their defense' is more precise.",
+    "explanationIncorrectD": "Option D, 'and this,' is also vague.",
+    "followUpCorrect": "Great job! Vague \"which\" and \"this\" are common SAT traps. How can you often fix a vague \"which\" or \"this\" reference?",
+    "followUpCorrectOptions": [
+      "A. By adding more commas.",
+      "B. By replacing the pronoun with a clear noun phrase.",
+      "C. By making the sentence shorter.",
+      "D. By using a different verb."
+    ],
+    "followUpCorrectAnswer": "B",
+    "followUpIncorrect": "Be careful of vague references, especially with \"which\" or \"this\" referring to an entire idea or clause. Replace them with clear noun phrases."
+  },
+  {
+    "id": "q51",
+    "section": 3,
+    "question": "15. The referee's objection to them complaining loudly was understandable.",
+    "options": [
+      "A. them",
+      "B. their",
+      "C. they",
+      "D. themselves"
+    ],
+    "correctAnswer": "B",
+    "hint": "The pronoun modifies the gerund \"complaining.\" Gerunds (verbs ending in -ing used as nouns) take possessive pronouns.",
+    "explanationCorrect": "Option B, 'their,' is correct because the pronoun is modifying the gerund 'complaining.' When a pronoun modifies a gerund, it must be in the possessive case.",
+    "explanationIncorrectA": "Option A, 'them,' is an object pronoun and is incorrect when modifying a gerund.",
+    "explanationIncorrectC": "Option C, 'they,' is a subject pronoun.",
+    "explanationIncorrectD": "Option D, 'themselves,' is a reflexive pronoun.",
+    "followUpCorrect": "Perfect! This is a more advanced rule. Complete this sentence: \"I don't appreciate _____ interrupting me.\"",
+    "followUpCorrectOptions": [
+      "A. him",
+      "B. his",
+      "C. he",
+      "D. himself"
+    ],
+    "followUpCorrectAnswer": "B",
+    "followUpIncorrect": "Remember that gerunds (verbs ending in -ing acting as nouns) take possessive pronouns."
+  },
+  {
+    "id": "q52",
+    "section": 3,
+    "question": "16. When one is practicing free throws, _____ should focus on proper form.",
+    "options": [
+      "A. they",
+      "B. he or she",
+      "C. one",
+      "D. him or her"
+    ],
+    "correctAnswer": "C",
+    "hint": "When \"one\" is used as a generic pronoun, subsequent pronouns referring to it should also be \"one\" or \"one's.\"",
+    "explanationCorrect": "Option C, 'one,' is the most formal and correct way to maintain consistency when 'one' is used as a generic pronoun.",
+    "explanationIncorrectA": "Option A, 'they,' is plural and does not agree with the singular 'one.'",
+    "explanationIncorrectB": "Option B, 'he or she,' is grammatically correct for singular, but 'one' is preferred for consistency when the antecedent is 'one.'",
+    "explanationIncorrectD": "Option D, 'him or her,' is in the object case and also lacks consistency with 'one.'",
+    "followUpCorrect": "Great! The consistency with \"one\" is important for formality. What is an alternative way to phrase this sentence to avoid the repetition of \"one\"?",
+    "followUpCorrectOptions": [
+      "A. When practicing free throws, people should focus on proper form.",
+      "B. When one is practicing free throws, he or she should focus on proper form.",
+      "C. When they are practicing free throws, they should focus on proper form.",
+      "D. When one is practicing free throws, you should focus on proper form."
+    ],
+    "followUpCorrectAnswer": "A",
+    "followUpIncorrect": "Pay attention to maintaining consistency when 'one' is used as a generic pronoun."
+  },
+  {
+    "id": "q53",
+    "section": 3,
+    "question": "17. In the instruction manual for the new basketball hoop, it says that assembly takes two hours.",
+    "options": [
+      "A. it",
+      "B. they",
+      "C. the manual",
+      "D. them"
+    ],
+    "correctAnswer": "C",
+    "hint": "Who or what \"says\" something? The pronoun \"it\" is used vaguely here.",
+    "explanationCorrect": "Option C, 'the manual,' clarifies the vague pronoun 'it' by specifying exactly who or what is saying the assembly takes two hours.",
+    "explanationIncorrectA": "Option A, 'it,' is the original vague pronoun.",
+    "explanationIncorrectB": "Option B, 'they,' would also be vague (who are \"they\" in this context?).",
+    "explanationIncorrectD": "Option D, 'them,' is an object pronoun.",
+    "followUpCorrect": "Excellent! Eliminating vague \"it\" and \"they\" makes your writing much clearer. Fix the vague pronoun in this sentence: \"At the gym, they say you need a membership.\"",
+    "followUpCorrectOptions": [
+      "A. At the gym, it says you need a membership.",
+      "B. At the gym, the staff says you need a membership.",
+      "C. At the gym, we say you need a membership.",
+      "D. At the gym, one says you need a membership."
+    ],
+    "followUpCorrectAnswer": "B",
+    "followUpIncorrect": "Avoid using \"it\" or \"they\" when the antecedent is unclear or too general. Replace them with a specific noun or noun phrase."
+  },
+  {
+    "id": "q54",
+    "section": 3,
+    "question": "18. The new point guard is faster than him.",
+    "options": [
+      "A. him",
+      "B. he",
+      "C. his",
+      "D. himself"
+    ],
+    "correctAnswer": "B",
+    "hint": "This is a comparison. Often, there's an implied verb after the pronoun in comparisons.",
+    "explanationCorrect": "Option B, 'he,' is correct because when comparing subjects, the pronoun must be in the subject case (e.g., \"faster than he is\"). Even if the verb is omitted, it is implied.",
+    "explanationIncorrectA": "Option A, 'him,' is an object pronoun and is incorrect for a subject comparison.",
+    "explanationIncorrectC": "Option C, 'his,' is a possessive pronoun.",
+    "explanationIncorrectD": "Option D, 'himself,' is a reflexive pronoun.",
+    "followUpCorrect": "Fantastic! Comparisons with pronouns are often tricky. Complete this sentence: \"No one on the team practices harder than _____.\"",
+    "followUpCorrectOptions": [
+      "A. her",
+      "B. she",
+      "C. them",
+      "D. us"
+    ],
+    "followUpCorrectAnswer": "B",
+    "followUpIncorrect": "In comparisons, use the same case for the pronoun as for the noun it's being compared to. Often, an implied verb helps you determine the correct case."
+  },
+  {
+    "id": "q55",
+    "section": 3,
+    "question": "19. The two best players, Sarah and me, were chosen for the All-Star team.",
+    "options": [
+      "A. me",
+      "B. I",
+      "C. myself",
+      "D. her"
+    ],
+    "correctAnswer": "B",
+    "hint": "The appositive (Sarah and me/I) renames the subject \"players.\" The pronoun should match the case of the noun it renames.",
+    "explanationCorrect": "Option B, 'I,' is correct. The phrase \"Sarah and I\" is an appositive that renames the subject \"The two best players.\" Since \"players\" is the subject, the pronoun within the appositive must also be in the subject case. (Think: \"Sarah was chosen... and I was chosen...\").",
+    "explanationIncorrectA": "Option A, 'me,' is an object pronoun and is incorrect when renaming a subject.",
+    "explanationIncorrectC": "Option C, 'myself,' is a reflexive pronoun.",
+    "explanationIncorrectD": "Option D, 'her,' is an object pronoun.",
+    "followUpCorrect": "Excellent! This is a sophisticated point often tested. Identify the correct pronoun: \"The winners, John and _____ , received their medals.\"",
+    "followUpCorrectOptions": [
+      "A. him",
+      "B. he",
+      "C. them",
+      "D. himself"
+    ],
+    "followUpCorrectAnswer": "B",
+    "followUpIncorrect": "When a pronoun is part of an appositive that renames a subject, it must be in the subject case. Test by removing the noun: \"Sarah and I were chosen.\""
+  },
+  {
+    "id": "q56",
+    "section": 3,
+    "question": "20. To whom did the coach give the award?",
+    "options": [
+      "A. who",
+      "B. whom",
+      "C. whoever",
+      "D. whomever"
+    ],
+    "correctAnswer": "B",
+    "hint": "\"Whom\" is the object form. It functions as the object of the preposition \"to.\"",
+    "explanationCorrect": "Option B, 'whom,' is correct because it is the object of the preposition 'to.' 'Whom' is the object form of 'who.'",
+    "explanationIncorrectA": "Option A, 'who,' is a subject pronoun and is incorrect here as the object of a preposition.",
+    "explanationIncorrectC": "Option C, 'whoever,' is a subject form for clauses.",
+    "explanationIncorrectD": "Option D, 'whomever,' is an object form for clauses, but the simple object of the preposition is 'whom.'",
+    "followUpCorrect": "You got it! \"Who\" vs. \"whom\" is a classic. Complete this sentence: \"_____ do you think will score the most points?\"",
+    "followUpCorrectOptions": [
+      "A. Whom",
+      "B. Who",
+      "C. Whomever",
+      "D. Whose"
+    ],
+    "followUpCorrectAnswer": "B",
+    "followUpIncorrect": "Remember the simple rule for \"who\" vs. \"whom\": If you can replace it with \"he/she\" (subject), use \"who.\" If you can replace it with \"him/her\" (object), use \"whom.\""
+  },
+  {
+    "id": "q57",
+    "section": 4,
+    "question": "By the time the new art exhibit opens next month, the museum _______ a major renovation for over six months.",
+    "options": [
+      "A) has been undergoing",
+      "B) will have been undergoing",
+      "C) had undergone",
+      "D) is undergoing"
+    ],
+    "correctAnswer": "B",
+    "hint": "Consider the timing of the events: a future point (opening) and an action that will have been in progress leading up to that point.",
+    "explanationCorrect": "The correct answer is 'will have been undergoing' (future perfect continuous). This tense is used to describe an action that will continue up to a certain point in the future. The renovation started in the past and will still be ongoing when the exhibit opens next month.",
+    "explanationIncorrectA": "Option A, 'has been undergoing' (present perfect continuous), indicates an action that started in the past and continues to the present, not a future point.",
+    "explanationIncorrectC": "Option C, 'had undergone' (past perfect), describes an action completed before a specific point in the past, which doesn't fit the future context.",
+    "explanationIncorrectD": "Option D, 'is undergoing' (present continuous), describes an action happening now, not an action that will have been in progress up to a future event.",
+    "followUpCorrect": "Which sentence correctly uses the future perfect continuous tense?",
+    "followUpCorrectOptions": [
+      "A) She has been studying for hours when I called.",
+      "B) They will have been living in Paris for ten years by the end of this year.",
+      "C) We were playing soccer all afternoon yesterday.",
+      "D) He works tirelessly on his projects."
+    ],
+    "followUpCorrectAnswer": "B",
+    "followUpIncorrect": "Review the uses of future perfect continuous tense, especially how it describes actions continuing up to a future point."
+  },
+  {
+    "id": "q58",
+    "section": 4,
+    "question": "Before she moved to the city, Maria _______ her entire life in a small rural town.",
+    "options": [
+      "A) spent",
+      "B) spends",
+      "C) had spent",
+      "D) will spend"
+    ],
+    "correctAnswer": "C",
+    "hint": "Think about which action happened first in the past.",
+    "explanationCorrect": "The correct answer is 'had spent' (past perfect). The past perfect tense is used to describe an action that was completed before another action in the past. Maria spending her life in the town happened before she moved to the city.",
+    "explanationIncorrectA": "Option A, 'spent' (simple past), could be used if there wasn't a clear sequence of two past events.",
+    "explanationIncorrectB": "Option B, 'spends' (simple present), refers to a habitual action in the present.",
+    "explanationIncorrectD": "Option D, 'will spend' (simple future), refers to an action that will happen in the future.",
+    "followUpCorrect": "In which scenario would you typically use the simple past tense instead of the past perfect?",
+    "followUpCorrectOptions": [
+      "A) When describing an action completed before another past action.",
+      "B) When describing a single completed action in the past without reference to another past event.",
+      "C) When describing an ongoing action that started in the past and continues to the present.",
+      "D) When describing a future event."
+    ],
+    "followUpCorrectAnswer": "B",
+    "followUpIncorrect": "Focus on understanding the sequence of events when using past tenses. The past perfect clarifies which action happened earlier."
+  },
+  {
+    "id": "q59",
+    "section": 4,
+    "question": "Scientists _______ for years to find a cure for the common cold, but they have not yet succeeded.",
+    "options": [
+      "A) had been trying",
+      "B) have been trying",
+      "C) are trying",
+      "D) tried"
+    ],
+    "correctAnswer": "B",
+    "hint": "The phrase 'but they have not yet succeeded' indicates an ongoing effort that started in the past and continues to the present.",
+    "explanationCorrect": "The correct answer is 'have been trying' (present perfect continuous). This tense is used to describe an action that began in the past, continues into the present, and may continue into the future. The effort to find a cure started in the past and is still ongoing, with no success yet.",
+    "explanationIncorrectA": "Option A, 'had been trying' (past perfect continuous), would imply the trying stopped before a specific past point, which contradicts 'have not yet succeeded'.",
+    "explanationIncorrectC": "Option C, 'are trying' (present continuous), focuses only on the present moment, not the duration from the past.",
+    "explanationIncorrectD": "Option D, 'tried' (simple past), implies the action is completed, which is incorrect given 'have not yet succeeded'.",
+    "followUpCorrect": "Which of the following sentences correctly uses the present perfect continuous tense?",
+    "followUpCorrectOptions": [
+      "A) She studied for her exams last night.",
+      "B) They have been building that bridge for three years now.",
+      "C) He will have finished his work by noon.",
+      "D) We walked to the store every day."
+    ],
+    "followUpCorrectAnswer": "B",
+    "followUpIncorrect": "Review the present perfect continuous tense. It's crucial for expressing actions that began in the past and continue to the present."
+  },
+  {
+    "id": "q60",
+    "section": 4,
+    "question": "Last summer, while I _______ on vacation, my neighbor _______ my plants every day.",
+    "options": [
+      "A) was; watered",
+      "B) am; waters",
+      "C) had been; was watering",
+      "D) were; water"
+    ],
+    "correctAnswer": "A",
+    "hint": "Consider two simultaneous actions in the past. One was ongoing, and the other was a repeated or habitual action during that period.",
+    "explanationCorrect": "The correct answer is 'was; watered'. 'Was' (past continuous) is used for the ongoing action of being on vacation. 'Watered' (simple past) describes the repeated action of the neighbor watering the plants during that past period.",
+    "explanationIncorrectB": "Option B uses present tenses, which don't fit the 'last summer' context.",
+    "explanationIncorrectC": "Option C, while using past tenses, is overly complex and implies a different relationship between the actions than the simple ongoing and repeated actions.",
+    "explanationIncorrectD": "Option D uses incorrect subject-verb agreement for 'I' ('were') and the wrong tense for 'water'.",
+    "followUpCorrect": "When is the past continuous tense typically used?",
+    "followUpCorrectOptions": [
+      "A) To describe an action completed in the past.",
+      "B) To describe an action that was ongoing at a specific time in the past.",
+      "C) To describe a habitual action in the present.",
+      "D) To describe a future event."
+    ],
+    "followUpCorrectAnswer": "B",
+    "followUpIncorrect": "Pay attention to how different past tenses are used to show the relationship between actions happening in the past, especially simultaneous or sequential events."
+  },
+  {
+    "id": "q61",
+    "section": 4,
+    "question": "If I _______ more time, I _______ learn a new language.",
+    "options": [
+      "A) had; would",
+      "B) have; will",
+      "C) had; will",
+      "D) have; would"
+    ],
+    "correctAnswer": "A",
+    "hint": "This is a conditional sentence. Consider the type of condition being expressed – a hypothetical situation.",
+    "explanationCorrect": "The correct answer is 'had; would'. This is an example of a second conditional sentence, which describes an unreal or hypothetical situation in the present or future. The structure is 'If + simple past, would + base form of verb'.",
+    "explanationIncorrectB": "Option B uses simple present and simple future, forming a first conditional, which is for real or likely situations.",
+    "explanationIncorrectC": "Option C mixes the tenses incorrectly for a second conditional.",
+    "explanationIncorrectD": "Option D also mixes the tenses incorrectly for a second conditional.",
+    "followUpCorrect": "Which of the following describes a third conditional sentence?",
+    "followUpCorrectOptions": [
+      "A) If it rains, we will stay home.",
+      "B) If I were you, I would take the offer.",
+      "C) If she had studied, she would have passed the exam.",
+      "D) If you heat water, it boils."
+    ],
+    "followUpCorrectAnswer": "C",
+    "followUpIncorrect": "Review the different types of conditional sentences (Type 1, Type 2, Type 3) and their corresponding verb tenses."
+  },
+  {
+    "id": "q62",
+    "section": 4,
+    "question": "Every morning, the baker _______ fresh bread for the neighborhood.",
+    "options": [
+      "A) baked",
+      "B) bakes",
+      "C) is baking",
+      "D) will bake"
+    ],
+    "correctAnswer": "B",
+    "hint": "The phrase 'Every morning' indicates a habitual action.",
+    "explanationCorrect": "The correct answer is 'bakes' (simple present). The simple present tense is used to describe habitual actions, routines, or general truths. 'Every morning' clearly indicates a routine.",
+    "explanationIncorrectA": "Option A, 'baked' (simple past), describes an action that happened in the past and is completed.",
+    "explanationIncorrectC": "Option C, 'is baking' (present continuous), describes an action happening at the moment of speaking.",
+    "explanationIncorrectD": "Option D, 'will bake' (simple future), describes an action that will happen in the future.",
+    "followUpCorrect": "Which sentence below uses the simple present tense correctly for a habitual action?",
+    "followUpCorrectOptions": [
+      "A) He is reading a book right now.",
+      "B) They went to the beach yesterday.",
+      "C) The sun rises in the east.",
+      "D) She will visit her grandmother next week."
+    ],
+    "followUpCorrectAnswer": "C",
+    "followUpIncorrect": "Review the basic uses of the simple present tense, especially for routines and facts."
+  },
+  {
+    "id": "q63",
+    "section": 4,
+    "question": "Right now, I _______ an interesting article about renewable energy.",
+    "options": [
+      "A) read",
+      "B) am reading",
+      "C) have read",
+      "D) will read"
+    ],
+    "correctAnswer": "B",
+    "hint": "The phrase 'Right now' signals an action happening at the moment of speaking.",
+    "explanationCorrect": "The correct answer is 'am reading' (present continuous). The present continuous tense is used to describe actions happening at the moment of speaking or temporary actions.",
+    "explanationIncorrectA": "Option A, 'read' (simple present), refers to habitual actions or facts.",
+    "explanationIncorrectC": "Option C, 'have read' (present perfect), indicates an action completed at an unspecified time in the past, or one that started in the past and continues to the present.",
+    "explanationIncorrectD": "Option D, 'will read' (simple future), refers to an action that will happen later.",
+    "followUpCorrect": "When would you typically use the present continuous tense?",
+    "followUpCorrectOptions": [
+      "A) For general truths.",
+      "B) For actions happening at the moment of speaking.",
+      "C) For completed past actions.",
+      "D) For future plans that are not yet confirmed."
+    ],
+    "followUpCorrectAnswer": "B",
+    "followUpIncorrect": "Understand that 'right now' is a key indicator for the present continuous tense."
+  },
+  {
+    "id": "q64",
+    "section": 4,
+    "question": "By the time we arrived at the concert, the band _______ their first song.",
+    "options": [
+      "A) started",
+      "B) had started",
+      "C) Plug",
+      "D) starts"
+    ],
+    "correctAnswer": "B",
+    "hint": "Two past actions are mentioned. Which one happened *before* the other?",
+    "explanationCorrect": "The correct answer is 'had started' (past perfect). The past perfect tense is used to describe an action that was completed before another action in the past. The band's starting the song occurred before we arrived.",
+    "explanationIncorrectA": "Option A, 'started' (simple past), suggests the two actions happened simultaneously or in quick succession without a clear 'before' relationship.",
+    "explanationIncorrectC": "Option C, 'was starting' (past continuous), would mean the band was in the process of starting as we arrived, which is a different nuance from having already begun.",
+    "explanationIncorrectD": "Option D, 'starts' (simple present), is incorrect for a past event.",
+    "followUpCorrect": "If the sentence were 'When we arrived at the concert, the band was starting their first song,' what would that imply about the timing?",
+    "followUpCorrectOptions": [
+      "A) The band finished the song before we arrived.",
+      "B) The band began the song exactly as we arrived.",
+      "C) The band was in the process of beginning the song when we arrived.",
+      "D) The band hadn't started yet when we arrived."
+    ],
+    "followUpCorrectAnswer": "C",
+    "followUpIncorrect": "Practice identifying which past action occurred first when multiple past events are described."
+  },
+  {
+    "id": "q65",
+    "section": 4,
+    "question": "I _______ to London many times, but I still haven't visited the Tower of London.",
+    "options": [
+      "A) went",
+      "B) have gone",
+      "C) have been",
+      "D) will go"
+    ],
+    "correctAnswer": "C",
+    "hint": "The sentence implies experience or visits to a place, with the speaker no longer there, but the experience is relevant to the present.",
+    "explanationCorrect": "The correct answer is 'have been' (present perfect). 'Have been to' is used to talk about visiting a place and returning. It emphasizes the experience of having visited, which is relevant to the current statement about not having visited a specific landmark yet.",
+    "explanationIncorrectA": "Option A, 'went' (simple past), is used for a completed action in the past where the exact time might be specified or understood, but it doesn't carry the implication of returning or ongoing relevance to the present.",
+    "explanationIncorrectB": "Option B, 'have gone' (present perfect), implies that the person is still there or on their way and hasn't returned.",
+    "explanationIncorrectD": "Option D, 'will go' (simple future), refers to an action that will happen in the future.",
+    "followUpCorrect": "What is the key difference between 'have been to' and 'have gone to'?",
+    "followUpCorrectOptions": [
+      "A) 'Have been to' means you are still there; 'have gone to' means you returned.",
+      "B) 'Have been to' means you returned; 'have gone to' means you are still there or on your way.",
+      "C) There is no difference; they are interchangeable.",
+      "D) 'Have been to' is informal; 'have gone to' is formal."
+    ],
+    "followUpCorrectAnswer": "B",
+    "followUpIncorrect": "Distinguish carefully between 'have been to' and 'have gone to' as they carry different implications about presence and return."
+  },
+  {
+    "id": "q66",
+    "section": 4,
+    "question": "If the weather _______ good tomorrow, we _______ hiking.",
+    "options": [
+      "A) is; will go",
+      "B) was; would go",
+      "C) had been; would have gone",
+      "D) is; go"
+    ],
+    "correctAnswer": "A",
+    "hint": "This is a real possibility in the future. Which conditional type fits?",
+    "explanationCorrect": "The correct answer is 'is; will go'. This is a first conditional sentence, used to express a real or very likely condition and its probable result in the future. The structure is 'If + simple present, will + base form of verb'.",
+    "explanationIncorrectB": "Option B is a second conditional, used for hypothetical or unlikely situations.",
+    "explanationIncorrectC": "Option C is a third conditional, used for hypothetical situations in the past (regrets/missed opportunities).",
+    "explanationIncorrectD": "Option D uses the simple present in both clauses, which is typically for zero conditional (general truths).",
+    "followUpCorrect": "Which conditional type is used for general truths or scientific facts?",
+    "followUpCorrectOptions": [
+      "A) First conditional",
+      "B) Second conditional",
+      "C) Third conditional",
+      "D) Zero conditional"
+    ],
+    "followUpCorrectAnswer": "D",
+    "followUpIncorrect": "Master the different conditional types. The first conditional is for real future possibilities."
+  },
+  {
+    "id": "q67",
+    "section": 4,
+    "question": "Despite the team's best efforts, they _______ to score a single goal throughout the entire game, which _______ their chances of winning the championship.",
+    "options": [
+      "A) failed; hurt",
+      "B) were failing; hurt",
+      "C) had failed; was hurting",
+      "D) have failed; hurts"
+    ],
+    "correctAnswer": "A",
+    "hint": "Both actions occurred and were completed in the past. Look for the most direct and simple past tense usage.",
+    "explanationCorrect": "The correct answer is 'failed; hurt' (simple past for both). Both actions are completed events in the past. The team's failure to score and the impact on their chances both happened and concluded during the game. The simple past is appropriate for describing completed actions at a specific time in the past.",
+    "explanationIncorrectB": "Option B, 'were failing' (past continuous), suggests an ongoing action, but the context implies a completed lack of scoring over the entire game. 'Hurt' is correct, but 'were failing' doesn't fit as well.",
+    "explanationIncorrectC": "Option C, 'had failed' (past perfect), would imply the failure happened *before* some other past event, which isn't specified here as distinct from the game itself. 'Was hurting' (past continuous) is also less precise for the direct consequence.",
+    "explanationIncorrectD": "Option D, 'have failed' (present perfect), implies a connection to the present, which isn't the primary focus of the past game. 'Hurts' (simple present) is incorrect as the impact was in the past.",
+    "followUpCorrect": "When is the simple past tense the most appropriate choice for describing a past event?",
+    "followUpCorrectOptions": [
+      "A) When an action started in the past and continues to the present.",
+      "B) When describing an action completed at a specific or understood time in the past.",
+      "C) When describing an ongoing action that started in the past and continues to the present.",
+      "D) When an action was completed before another past action."
+    ],
+    "followUpCorrectAnswer": "B",
+    "followUpIncorrect": "Remember that sometimes the simplest past tense is the most accurate. Avoid overcomplicating with perfect or continuous tenses when a simple past will do for completed actions."
+  },
+  {
+    "id": "q68",
+    "section": 4,
+    "question": "Although the ancient manuscript _______ for centuries, its true significance _______ until recent archaeological discoveries.",
+    "options": [
+      "A) existed; was not realizing",
+      "B) had existed; was not realized",
+      "C) has existed; is not realized",
+      "D) exists; will not be realized"
+    ],
+    "correctAnswer": "B",
+    "hint": "The sentence describes two actions in the past. One action (abandonment) continued up to another point in the past (discovery and realization), which happened passively.",
+    "explanationCorrect": "The correct answer is 'had existed; was not realized'. 'Had existed' (past perfect) correctly indicates that the manuscript's existence spanned a period up to the point of discovery. 'Was not realized' (past passive) is appropriate because the significance *was* realized by someone, not that it realized itself. The overall context is past events.",
+    "explanationIncorrectA": "Option A, 'existed' (simple past), is plausible for the first blank, but 'was not realizing' (past continuous active) is grammatically incorrect for 'significance' as it cannot 'realize' itself. It needs to be in the passive voice.",
+    "explanationIncorrectC": "Option C, 'has existed' (present perfect), and 'is not realized' (present passive) indicate relevance to the present, which contradicts 'until recent archaeological discoveries,' suggesting a completed past event.",
+    "explanationIncorrectD": "Option D, 'exists' (simple present), and 'will not be realized' (future passive), places the actions in the present and future, not the past.",
+    "followUpCorrect": "In the phrase 'was not realized,' why is the passive voice used?",
+    "followUpCorrectOptions": [
+      "A) To emphasize who performed the action.",
+      "B) Because the subject ('significance') is receiving the action, not performing it.",
+      "C) To make the sentence sound more formal.",
+      "D) It is an error; the active voice should be used."
+    ],
+    "followUpCorrectAnswer": "B",
+    "followUpIncorrect": "This question tests both verb tense and voice (active/passive). Ensure you understand when to use the passive voice, especially when the subject receives the action."
+  },
+  {
+    "id": "q69",
+    "section": 4,
+    "question": "Since the new policy _______ into effect last month, the company's productivity _______ significantly.",
+    "options": [
+      "A) came; has increased",
+      "B) has come; increased",
+      "C) came; increased",
+      "D) comes; increases"
+    ],
+    "correctAnswer": "A",
+    "hint": "One action is a specific past event, and the other is a change that started then and continues to or affects the present.",
+    "explanationCorrect": "The correct answer is 'came; has increased'. 'Came' (simple past) is correct for the policy going into effect at a specific past time ('last month'). 'Has increased' (present perfect) is correct for describing a change that started in the past (since the policy came) and continues to or has a result in the present.",
+    "explanationIncorrectB": "Option B, 'has come' (present perfect), is less precise for a specific past event like 'last month'. 'Increased' (simple past) would imply the increase is also a completed past event without ongoing relevance.",
+    "explanationIncorrectC": "Option C, 'came; increased' (simple past for both), suggests both actions are completed and unrelated to the present, which contradicts 'since' and the implied ongoing effect.",
+    "explanationIncorrectD": "Option D, 'comes; increases' (simple present for both), describes habitual actions or general truths, not specific past events and their present consequences.",
+    "followUpCorrect": "Which conjunction or phrase typically signals the use of the present perfect tense?",
+    "followUpCorrectOptions": [
+      "A) Yesterday",
+      "B) Last week",
+      "C) Since",
+      "D) At this moment"
+    ],
+    "followUpCorrectAnswer": "C",
+    "followUpIncorrect": "Pay close attention to time markers like 'since' which often connect a past event to its ongoing effect in the present, requiring the present perfect."
+  },
+  {
+    "id": "q70",
+    "section": 4,
+    "question": "The archaeologist, who _______ over two decades studying ancient civilizations, _______ a groundbreaking discovery last week.",
+    "options": [
+      "A) had spent; made",
+      "B) has spent; made",
+      "C) spent; had made",
+      "D) spends; makes"
+    ],
+    "correctAnswer": "B",
+    "hint": "The first clause describes an ongoing duration of study up to the present or recent past, relevant to the recent discovery. The second action is a specific, completed past event.",
+    "explanationCorrect": "The correct answer is 'has spent; made'. 'Has spent' (present perfect) is appropriate for describing an activity that started in the past and continues up to the present, or whose duration is relevant to the present ('over two decades studying...'). The act of studying is still true or has just ceased. 'Made' (simple past) is correct for the specific, completed action of making a discovery 'last week'.",
+    "explanationIncorrectA": "Option A, 'had spent' (past perfect), would imply the spending of two decades was completed before *another* past action, which is not the primary relationship here. If the implication was that he finished his studies *before* some other past event, it might fit, but 'last week' points to a recent, completed action.",
+    "explanationIncorrectC": "Option C, 'spent' (simple past), for the first blank does not convey the sense of duration leading up to the present. 'Had made' (past perfect) is incorrect as the discovery is a recent past event, not one that happened before another past event.",
+    "explanationIncorrectD": "Option D uses present tenses, which are incorrect for completed past actions.",
+    "followUpCorrect": "When would 'had spent' (past perfect) be a more suitable choice for the first blank?",
+    "followUpCorrectOptions": [
+      "A) If the sentence ended with 'by the time he retired'.",
+      "B) If the sentence was comparing research methods *prior to the internet* with methods *after* the internet, within a larger past narrative.",
+      "C) If the sentence referred to a future event.",
+      "D) If the sentence was a general truth."
+    ],
+    "followUpCorrectAnswer": "A",
+    "followUpIncorrect": "This question requires a nuanced understanding of how present perfect (for relevance to present) and past perfect (for sequence in the past) function alongside simple past."
+  },
+  {
+    "id": "q71",
+    "section": 4,
+    "question": "If only I _______ harder for the exam, I _______ a better grade.",
+    "options": [
+      "A) had studied; would have gotten",
+      "B) studied; would get",
+      "C) study; will get",
+      "D) have studied; would get"
+    ],
+    "correctAnswer": "A",
+    "hint": "This sentence expresses regret about a past situation. Which conditional type is used for hypothetical past situations?",
+    "explanationCorrect": "The correct answer is 'had studied; would have gotten'. This is a third conditional sentence, used to express hypothetical situations in the past (regrets or missed opportunities). The structure is 'If + past perfect, would have + past participle'. 'If only' often introduces this type of hypothetical past situation.",
+    "explanationIncorrectB": "Option B is a second conditional, used for hypothetical situations in the present or future.",
+    "explanationIncorrectC": "Option C is a first conditional, used for real or likely situations in the future.",
+    "explanationIncorrectD": "Option D incorrectly mixes present perfect with the second conditional structure.",
+    "followUpCorrect": "What is the primary function of a third conditional sentence?",
+    "followUpCorrectOptions": [
+      "A) To state general truths.",
+      "B) To express a real possibility in the future.",
+      "C) To talk about hypothetical situations in the past and their consequences.",
+      "D) To describe an ongoing action in the present."
+    ],
+    "followUpCorrectAnswer": "C",
+    "followUpIncorrect": "Master the third conditional, especially when dealing with expressions of regret or counterfactual pasts."
+  },
+  {
+    "id": "q72",
+    "section": 4,
+    "question": "By the time he graduates next year, Mark _______ his academic research for nearly five years.",
+    "options": [
+      "A) was conducting",
+      "B) has conducted",
+      "C) will have been conducting",
+      "D) conducted"
+    ],
+    "correctAnswer": "C",
+    "hint": "The action of conducting research will continue up to a specific future point (graduation), indicating a duration.",
+    "explanationCorrect": "The correct answer is 'will have been conducting' (future perfect continuous). This tense describes an action that will continue up to a specific point in the future (his graduation) and emphasizes the duration of that action ('for nearly five years').",
+    "explanationIncorrectA": "Option A, 'was conducting' (past continuous), describes an action ongoing in the past.",
+    "explanationIncorrectB": "Option B, 'has conducted' (present perfect), describes actions completed at an unspecified past time or continuing to the present.",
+    "explanationIncorrectD": "Option D, 'conducted' (simple past), describes a completed action in the past.",
+    "followUpCorrect": "Provide another example of a sentence correctly using the future perfect continuous tense.",
+    "followUpCorrectOptions": [
+      "A) She will finish her novel by December.",
+      "B) They are building a new house.",
+      "C) By 2030, we will have been living in this city for twenty years.",
+      "D) He had been waiting for an hour when I arrived."
+    ],
+    "followUpCorrectAnswer": "C",
+    "followUpIncorrect": "Master the different conditional types. The first conditional is for real future possibilities."
+  },
+  {
+    "id": "q73",
+    "section": 4,
+    "question": "The ancient city, which _______ abandoned for centuries, _______ only recently by archaeologists.",
+    "options": [
+      "A) had been; was discovered",
+      "B) has been; is discovered",
+      "C) was; discovered",
+      "D) had been; discovered"
+    ],
+    "correctAnswer": "A",
+    "hint": "One action (abandonment) happened before another past action (discovery). The discovery itself was a passive event.",
+    "explanationCorrect": "The correct answer is 'had been; was discovered'. 'Had been' (past perfect) is correct for the state of being abandoned, which occurred and continued *before* the discovery. 'Was discovered' (past passive) is correct because the city *was* discovered by someone, not that it realized itself. The overall context is past events.",
+    "explanationIncorrectB": "Option B uses present tenses, which are incorrect for a historical discovery that 'recently' happened.",
+    "explanationIncorrectC": "Option C, 'was' (simple past), is less precise for the 'abandoned for centuries' duration that preceded the discovery. 'Discovered' (active voice) is incorrect as the city is the object of the discovery, not the subject performing it.",
+    "explanationIncorrectD": "Option D, 'had been' is correct for the first blank, but 'discovered' (active voice) is incorrect for the second, as the city did not perform the action of discovering.",
+    "followUpCorrect": "Why is the passive voice crucial in the second part of the sentence?",
+    "followUpCorrectOptions": [
+      "A) To emphasize the archaeologist.",
+      "B) Because the subject ('significance') is receiving the action, not performing it.",
+      "C) To make the sentence more complex.",
+      "D) It is a matter of stylistic choice rather than grammar."
+    ],
+    "followUpCorrectAnswer": "B",
+    "followUpIncorrect": "This question tests both verb tense and voice (active/passive). Ensure you understand sequence of events in the past and when to use passive voice."
+  },
+  {
+    "id": "q74",
+    "section": 4,
+    "question": "Even though she _______ for hours, Sarah still felt energetic enough to go for a run.",
+    "options": [
+      "A) had been working",
+      "B) has been working",
+      "C) worked",
+      "D) was working"
+    ],
+    "correctAnswer": "A",
+    "hint": "Her working happened for a duration before another past action (feeling energetic).",
+    "explanationCorrect": "The correct answer is 'had been working' (past perfect continuous). This tense describes an action that continued for a period in the past, up to another specific point in the past. Sarah's working for hours was an ongoing activity that concluded or paused right before she felt energetic enough to run.",
+    "explanationIncorrectB": "Option B, 'has been working' (present perfect continuous), would imply the working continued up to the present, not a point in the past.",
+    "explanationIncorrectC": "Option C, 'worked' (simple past), doesn't convey the duration of the action ('for hours') as clearly as the continuous form.",
+    "explanationIncorrectD": "Option D, 'was working' (past continuous), describes an action ongoing at a specific point in the past, but 'had been working' better emphasizes the duration leading up to the subsequent event.",
+    "followUpCorrect": "What is the key difference in meaning between 'She worked for hours' and 'She had been working for hours'?",
+    "followUpCorrectOptions": [
+      "A) No difference, they are interchangeable.",
+      "B) The first implies a single, completed action; the second emphasizes duration up to a specific past point.",
+      "C) The first refers to the future; the second to the past.",
+      "D) The first is formal; the second is informal."
+    ],
+    "followUpCorrectAnswer": "B",
+    "followUpIncorrect": "Focus on the nuance of the past perfect continuous. It's used when an action *was ongoing* for a duration *before another past event*."
+  },
+  {
+    "id": "q75",
+    "section": 4,
+    "question": "The economist predicted that by the end of the decade, artificial intelligence _______ many industries.",
+    "options": [
+      "A) transformed",
+      "B) will have transformed",
+      "C) is transforming",
+      "D) has transformed"
+    ],
+    "correctAnswer": "B",
+    "hint": "The action of transformation will be completed by a specific point in the future ('by the end of the decade').",
+    "explanationCorrect": "The correct answer is 'will have transformed' (future perfect). This tense is used to describe an action that will be completed by a certain time in the future. The transformation will be finished by the end of the decade.",
+    "explanationIncorrectA": "Option A, 'transformed' (simple past), is incorrect as it refers to a past action.",
+    "explanationIncorrectC": "Option C, 'is transforming' (present continuous), describes an action happening now.",
+    "explanationIncorrectD": "Option D, 'has transformed' (present perfect), indicates an action completed at an unspecified time in the past or continuing to the present.",
+    "followUpCorrect": "Create a sentence using the future perfect tense to describe an action that will be completed by next month.",
+    "followUpCorrectOptions": [
+      "A) I am going to paint the house next month.",
+      "B) By next month, I will have painted the entire house.",
+      "C) I painted the house last month.",
+      "D) I have been painting the house since last month."
+    ],
+    "followUpCorrectAnswer": "B",
+    "followUpIncorrect": "Practice using the future perfect tense to describe actions that will be finished before a specified future time."
+  },
+  {
+    "id": "q76",
+    "section": 4,
+    "question": "Before the invention of the internet, people _______ primarily on libraries and physical books for research.",
+    "options": [
+      "A) relied",
+      "B) have relied",
+      "C) had relied",
+      "D) were relying"
+    ],
+    "correctAnswer": "A",
+    "hint": "This describes a habitual action or state that existed consistently in the past, before a specific past event.",
+    "explanationCorrect": "The correct answer is 'relied' (simple past). The simple past tense is appropriate here to describe a habitual or continuous action that occurred over a period in the past, up until the specific past event of the internet's invention. While 'had relied' could be argued for emphasizing that it happened *before* the invention, 'relied' is simpler and equally accurate for describing a past state of affairs.",
+    "explanationIncorrectB": "Option B, 'have relied' (present perfect), connects the action to the present, which is incorrect as the reliance stopped with the internet's arrival.",
+    "explanationIncorrectC": "Option C, 'had relied' (past perfect), would technically be grammatically correct if the emphasis was strictly on the action finishing *before* another past action. However, 'relied' (simple past) describes the general past state, which is sufficient and often preferred for habitual past actions when the 'before' is clearly implied by context.",
+    "explanationIncorrectD": "Option D, 'were relying' (past continuous), would imply a temporary or ongoing action at a specific point in the past, not a general reliance over a period.",
+    "followUpCorrect": "In what situation might 'had relied' be a more precise choice for the first blank?",
+    "followUpCorrectOptions": [
+      "A) If the sentence was describing current research habits.",
+      "B) If the sentence was comparing research methods *prior to the internet* with methods *after* the internet, within a larger past narrative.",
+      "C) If the sentence referred to a future event.",
+      "D) If the sentence was a command."
+    ],
+    "followUpCorrectAnswer": "B",
+    "followUpIncorrect": "Consider whether a simple past tense is sufficient for past habits or states, or if a perfect tense is truly needed to show sequence or duration in relation to *another* past event."
+  },
+  {
+    "id": "q77",
+    "section": 4,
+    "question": "The scientific community _______ tirelessly for years to unravel the mysteries of dark matter, and significant progress _______ just last month.",
+    "options": [
+      "A) had been working",
+      "B) has been working",
+      "C) worked",
+      "D) is working"
+    ],
+    "correctAnswer": "B",
+    "hint": "The first action is ongoing up to the present; the second is a specific, completed past action, and it happened passively.",
+    "explanationCorrect": "The correct answer is 'has been working; was made'. 'Has been working' (present perfect continuous) correctly indicates that the scientific community's effort started in the past and continues up to the present. 'Was made' (past passive) is correct for the specific, completed past action of making progress ('just last month'), and progress is the recipient of the action.",
+    "explanationIncorrectA": "Option A, 'had been working' (past perfect continuous), implies the work stopped before some other past event, which isn't the case here. 'Was made' is correct.",
+    "explanationIncorrectC": "Option C, 'worked' (simple past), doesn't convey the ongoing nature of the effort. 'Made' (active voice) is incorrect for 'progress', which is made, not making itself.",
+    "explanationIncorrectD": "Option D, 'is working' (present continuous), doesn't convey the duration from the past. 'Makes' (simple present) is incorrect for a specific past event.",
+    "followUpCorrect": "What is the function of 'just last month' in determining the tense for the second blank?",
+    "followUpCorrectOptions": [
+      "A) It indicates a future action.",
+      "B) It indicates an ongoing action.",
+      "C) It specifies a completed action in the recent past.",
+      "D) It specifies a habitual action."
+    ],
+    "followUpCorrectAnswer": "C",
+    "followUpIncorrect": "This question tests the careful distinction between present perfect continuous (ongoing to present) and simple past (completed at a specific past time), combined with passive voice."
+  },
+  {
+    "id": "q78",
+    "section": 4,
+    "question": "Many experts believe that by the middle of the 21st century, climate change _______ irreversible damage to the planet unless drastic measures _______ soon.",
+    "options": [
+      "A) caused; are taken",
+      "B) will have caused; are taken",
+      "C) is causing; took",
+      "D) has caused; will be taken"
+    ],
+    "correctAnswer": "B",
+    "hint": "The first action is a future completion by a specific time, and the second is a present condition leading to a future outcome, requiring a passive voice.",
+    "explanationCorrect": "The correct answer is 'will have caused; are taken'. 'Will have caused' (future perfect) is used for an action that will be completed by a certain future time ('by the middle of the 21st century'). 'Are taken' (present passive) is used in the 'unless' clause for a general condition in the present that impacts the future, and 'measures' are *taken* (passive voice).",
+    "explanationIncorrectA": "Option A uses past tense for the first blank and an incorrect passive tense for the second.",
+    "explanationIncorrectC": "Option C mixes present continuous with a simple past passive, which doesn't fit the future prediction and conditional structure.",
+    "explanationIncorrectD": "Option D uses present perfect for a future event and future passive for the conditional clause, which is incorrect.",
+    "followUpCorrect": "What type of conditional structure is present in the second part of the sentence ('unless drastic measures are taken soon')?",
+    "followUpCorrectOptions": [
+      "A) Zero conditional",
+      "B) First conditional (implied negative)",
+      "C) Second conditional",
+      "D) Third conditional"
+    ],
+    "followUpCorrectAnswer": "B",
+    "followUpIncorrect": "Master the different conditional types. The first conditional is for real future possibilities."
+  },
+  {
+        "id": "q1",
+        "section": 5,
+        "question": "The man with all the birds ___ on my street.",
+        "options": [
+            "A) live",
+            "B) lives",
+            "C) living",
+            "D) lived"
+        ],
+        "correctAnswer": "B",
+        "hint": "The verb should agree with the subject, 'The man,' not the prepositional phrase 'with all the birds.'",
+        "feedback": {
+            "correct_no_hint": "✅ Great! You correctly identified the singular subject 'The man' and chose the singular verb 'lives.'",
+            "correct_hint": "✅ Good use of the hint. Remember, interrupting phrases don't change the subject-verb agreement.",
+            "incorrect_no_hint": "❌ The subject is 'The man' (singular), not 'the birds.' The correct verb should be 'lives.'",
+            "incorrect_hint": "❌ Even with the hint, you missed that 'The man' is the subject. He is one person, so the verb must be singular."
+        },
+        "followUpQuestion": "What is the true subject of the sentence?",
+        "followUpOptions": [
+            "A) birds",
+            "B) man",
+            "C) street",
+            "D) all"
+        ],
+        "followUpAnswer": "B"
+    },
+    {
+        "id": "q2",
+        "section": 5,
+        "question": "The players, as well as the captain, ___ to win.",
+        "options": [
+            "A) want",
+            "B) wants",
+            "C) wanted",
+            "D) wanting"
+        ],
+        "correctAnswer": "A",
+        "hint": "The phrase 'as well as...' does not create a compound subject. The verb agrees with the first subject.",
+        "feedback": {
+            "correct_no_hint": "✅ Excellent! You correctly identified that 'The players' is the plural subject and chose the plural verb 'want.'",
+            "correct_hint": "✅ Good job using the hint. Remember that phrases like 'as well as' don't make the subject plural.",
+            "incorrect_no_hint": "❌ The subject is 'The players' (plural), not 'the captain.' The verb should be 'want.'",
+            "incorrect_hint": "❌ The hint explains that 'The players' is the subject. Since it's plural, the verb should be 'want,' not 'wants.'"
+        },
+        "followUpQuestion": "When a subject is followed by 'as well as...', what does the verb agree with?",
+        "followUpOptions": [
+            "A) The first subject",
+            "B) The second subject",
+            "C) Both subjects",
+            "D) The closest subject"
+        ],
+        "followUpAnswer": "A"
+    },
+    {
+        "id": "q3",
+        "section": 5,
+        "question": "One of my sisters ___ going on a trip to France.",
+        "options": [
+            "A) is",
+            "B) are",
+            "C) were",
+            "D) have"
+        ],
+        "correctAnswer": "A",
+        "hint": "The subject is the indefinite pronoun 'One,' which is always singular.",
+        "feedback": {
+            "correct_no_hint": "✅ Correct! You identified the singular subject 'One' and correctly chose 'is.'",
+            "correct_hint": "✅ Good use of the hint. Indefinite pronouns like 'one' or 'everybody' are always singular.",
+            "incorrect_no_hint": "❌ The subject is 'One,' not 'sisters.' 'One' is singular, so the verb should be 'is.'",
+            "incorrect_hint": "❌ The hint points out that 'One' is the subject. Since it's singular, the correct verb is 'is.'"
+        },
+        "followUpQuestion": "Why is 'is' the correct verb?",
+        "followUpOptions": [
+            "A) The verb agrees with 'sisters'",
+            "B) 'One' is a singular subject",
+            "C) 'France' is a singular noun",
+            "D) The prepositional phrase 'of my sisters' makes the verb singular"
+        ],
+        "followUpAnswer": "B"
+    },
+    {
+        "id": "q4",
+        "section": 5,
+        "question": "The committee ___ these questions carefully.",
+        "options": [
+            "A) debate",
+            "B) debates",
+            "C) debated",
+            "D) debating"
+        ],
+        "correctAnswer": "B",
+        "hint": "A collective noun like 'committee' takes a singular verb when it acts as a single unit.",
+        "feedback": {
+            "correct_no_hint": "✅ Perfect! You knew that 'committee' acts as a singular unit and chose 'debates.'",
+            "correct_hint": "✅ Good use of the hint. 'Committee' is a collective noun, and in this context, it is a single body.",
+            "incorrect_no_hint": "❌ 'The committee' is a single group, so it's a singular subject. The correct verb is 'debates.'",
+            "incorrect_hint": "❌ The hint tells you that 'committee' is a singular collective noun. The verb should be singular to match."
+        },
+        "followUpQuestion": "What kind of noun is 'committee'?",
+        "followUpOptions": [
+            "A) Proper noun",
+            "B) Collective noun",
+            "C) Abstract noun",
+            "D) Common noun"
+        ],
+        "followUpAnswer": "B"
+    },
+    {
+        "id": "q5",
+        "section": 5,
+        "question": "There ___ fifteen candies in that bag. Now there ___ only one left!",
+        "options": [
+            "A) was, is",
+            "B) were, is",
+            "C) was, are",
+            "D) were, are"
+        ],
+        "correctAnswer": "B",
+        "hint": "In a 'There is/are' sentence, the verb agrees with the noun that follows it.",
+        "feedback": {
+            "correct_no_hint": "✅ Excellent! You correctly matched 'were' with 'candies' and 'is' with 'one.'",
+            "correct_hint": "✅ Good job using the hint. The verb in 'there' sentences is determined by the subject that follows it.",
+            "incorrect_no_hint": "❌ The first blank is plural because 'candies' is plural, and the second is singular because 'one' is singular. The correct answer is 'were, is.'",
+            "incorrect_hint": "❌ Remember the rule from the hint: 'were' agrees with 'candies' and 'is' agrees with 'one.' The order matters."
+        },
+        "followUpQuestion": "What is the subject of a sentence that begins with 'There'?",
+        "followUpOptions": [
+            "A) There",
+            "B) The verb",
+            "C) The noun that follows the verb",
+            "D) A pronoun"
+        ],
+        "followUpAnswer": "C"
+    },
+    {
+        "id": "q6",
+        "section": 5,
+        "question": "The number of new bands from my hometown of Austin ___ astonishing when you consider that the city used to be much smaller than it is today.",
+        "options": [
+            "A) are",
+            "B) were",
+            "C) is",
+            "D) astonish"
+        ],
+        "correctAnswer": "C",
+        "hint": "'The number of' is a singular subject, while 'a number of' is a plural subject.",
+        "feedback": {
+            "correct_no_hint": "✅ Perfect! You correctly identified 'The number of' as a singular subject and chose 'is.'",
+            "correct_hint": "✅ Great use of the hint. This is a common SAT trap, and you handled it well.",
+            "incorrect_no_hint": "❌ The subject is 'The number' (singular), not 'bands.' The verb should be 'is.'",
+            "incorrect_hint": "❌ The hint tells you that 'The number' is a singular subject. The correct verb is 'is.'"
+        },
+        "followUpQuestion": "How does the subject-verb agreement rule for 'a number of' differ from 'the number of'?",
+        "followUpOptions": [
+            "A) 'A number' is singular, 'the number' is plural",
+            "B) 'A number' is plural, 'the number' is singular",
+            "C) Both are always plural",
+            "D) Both are always singular"
+        ],
+        "followUpAnswer": "B"
+    },
+    {
+        "id": "q7",
+        "section": 5,
+        "question": "Both the egg and the eggplant, which have little in common with one another, ___ very versatile when it comes to preparing a home-cooked meal for your family.",
+        "options": [
+            "A) is",
+            "B) are",
+            "C) they are",
+            "D) was"
+        ],
+        "correctAnswer": "B",
+        "hint": "A compound subject joined by 'and' is plural.",
+        "feedback": {
+            "correct_no_hint": "✅ Correct! 'Both the egg and the eggplant' is a plural subject, so 'are' is the right choice.",
+            "correct_hint": "✅ Good use of the hint. Compound subjects joined by 'and' are treated as plural.",
+            "incorrect_no_hint": "❌ The subject is plural because 'egg' and 'eggplant' are joined by 'and.' The correct verb is 'are.'",
+            "incorrect_hint": "❌ The hint reminds you that 'and' makes the subject plural. The verb must be 'are.'"
+        },
+        "followUpQuestion": "Why is the subject considered plural?",
+        "followUpOptions": [
+            "A) Because there are two nouns",
+            "B) Because of the words 'both' and 'and'",
+            "C) Because the nouns are inanimate",
+            "D) Because the verb is in the plural form"
+        ],
+        "followUpAnswer": "B"
+    },
+    {
+        "id": "q8",
+        "section": 5,
+        "question": "The use of various drinking vessels for different dining situations ___ a commonly accepted practice across many world cultures.",
+        "options": [
+            "A) are",
+            "B) were",
+            "C) is",
+            "D) being"
+        ],
+        "correctAnswer": "C",
+        "hint": "The subject is 'The use,' not the plural nouns in the prepositional phrases that follow it.",
+        "feedback": {
+            "correct_no_hint": "✅ Exactly! The subject is the singular noun 'The use,' so the verb 'is' is correct.",
+            "correct_hint": "✅ Great use of the hint. You correctly identified 'The use' as the subject and ignored the distracting prepositional phrases.",
+            "incorrect_no_hint": "❌ The subject is 'The use' (singular), not 'vessels.' The verb should be 'is.'",
+            "incorrect_hint": "❌ The hint points out that 'The use' is the subject. Since it's singular, the correct verb is 'is.'"
+        },
+        "followUpQuestion": "What is the subject of this sentence?",
+        "followUpOptions": [
+            "A) drinking vessels",
+            "B) dining situations",
+            "C) The use",
+            "D) world cultures"
+        ],
+        "followUpAnswer": "C"
+    },
+    {
+        "id": "q9",
+        "section": 5,
+        "question": "Neither smoking nor drinking alcoholic beverages ___ good for your long-term health.",
+        "options": [
+            "A) are",
+            "B) to smoke nor drinking alcoholic beverages is",
+            "C) smoking nor to drink alcoholic beverages are",
+            "D) is"
+        ],
+        "correctAnswer": "D",
+        "hint": "With 'neither/nor' subjects, the verb agrees with the subject closest to it.",
+        "feedback": {
+            "correct_no_hint": "✅ Right! 'Drinking alcoholic beverages' is a singular gerund phrase, so 'is' is the correct verb.",
+            "correct_hint": "✅ Good use of the hint. The closest subject determines the verb agreement in 'neither/nor' constructions.",
+            "incorrect_no_hint": "❌ The subject closest to the verb is 'drinking,' which is a singular gerund. The verb should be 'is.'",
+            "incorrect_hint": "❌ The hint reminds you to look at the closer subject, which is 'drinking.' The verb 'is' agrees with this singular subject."
+        },
+        "followUpQuestion": "When subjects are joined by 'neither/nor', the verb agrees with which subject?",
+        "followUpOptions": [
+            "A) The first subject",
+            "B) The last (closest) subject",
+            "C) Both subjects",
+            "D) The verb is always plural"
+        ],
+        "followUpAnswer": "B"
+    },
+    {
+        "id": "q10",
+        "section": 5,
+        "question": "The school of fish, hiding among the jagged coral, ___ easily seen by the hammerhead shark, despite the gloomy camouflage of the surroundings.",
+        "options": [
+            "A) were",
+            "B) seen",
+            "C) are easily seen",
+            "D) was easily seen"
+        ],
+        "correctAnswer": "D",
+        "hint": "A collective noun like 'school' is a singular subject and requires a singular verb.",
+        "feedback": {
+            "correct_no_hint": "✅ Awesome! You knew that 'The school' is a singular collective noun and correctly chose 'was.'",
+            "correct_hint": "✅ The hint helped you see that 'school' is a single unit, so a singular verb is correct.",
+            "incorrect_no_hint": "❌ The subject is 'The school' (singular), not 'fish.' The correct verb is 'was.'",
+            "incorrect_hint": "❌ The hint explains that 'school' is a singular collective noun. The verb must be singular, 'was.'"
+        },
+        "followUpQuestion": "Which word is the subject of this sentence?",
+        "followUpOptions": [
+            "A) fish",
+            "B) coral",
+            "C) school",
+            "D) shark"
+        ],
+        "followUpAnswer": "C"
+    },
+    {
+        "id": "q11",
+        "section": 5,
+        "question": "Which of the following is a complete sentence?",
+        "options": [
+            "A) The researchers, who were all from the same university and had worked on similar projects for years.",
+            "B) In the midst of the bustling city, a small, quiet cafe.",
+            "C) The ancient manuscript, once thought to be a legend, was finally unearthed by the archaeological team.",
+            "D) Having concluded the experiment, the data now being meticulously analyzed."
+        ],
+        "correctAnswer": "C",
+        "hint": "A complete sentence must contain a subject and a verb and express a complete thought.",
+        "feedback": {
+            "correct_no_hint": "✅ Correct! Option C contains a subject ('manuscript') and a verb ('was unearthed') and expresses a complete thought.",
+            "correct_hint": "✅ Great use of the hint! Options A, B, and D are all fragments that lack a main verb or a complete thought.",
+            "incorrect_no_hint": "❌ That is a fragment. Remember, a complete sentence needs a subject and a verb. Only option C has both.",
+            "incorrect_hint": "❌ Even with the hint, you missed that options A, B, and D are fragments. Look for a main subject and a main verb that work together."
+        },
+        "followUpQuestion": "Why are options A, B, and D considered fragments?",
+        "followUpOptions": [
+            "A) They all contain a verb but no subject",
+            "B) They all lack a main verb or a complete thought",
+            "C) They are too short to be complete sentences",
+            "D) They all begin with a dependent clause"
+        ],
+        "followUpAnswer": "B"
+    },
+    {
+        "id": "q12",
+        "section": 5,
+        "question": "The following is an incomplete sentence: The artist’s work, a striking blend of abstract forms and realistic portraits.\nWhich of the following would best correct the fragment?",
+        "options": [
+            "A) The artist’s work, a striking blend of abstract forms and realistic portraits, and it was admired by many.",
+            "B) The artist’s work, a striking blend of abstract forms and realistic portraits, was admired by many.",
+            "C) The artist’s work was a striking blend of abstract forms and realistic portraits.",
+            "D) A and B are both correct."
+        ],
+        "correctAnswer": "C",
+        "hint": "The original sentence is missing a main verb. You need to add a verb to make it a complete sentence.",
+        "feedback": {
+            "correct_no_hint": "✅ Correct! Option C corrects the fragment by directly adding the verb 'was' to the subject 'work.'",
+            "correct_hint": "✅ Great! The hint guided you to add a verb. Option C is the most direct and effective way to do this.",
+            "incorrect_no_hint": "❌ The original fragment lacks a verb. Only option C directly adds a verb to create a single, complete sentence. Options A and B are less effective or grammatically flawed.",
+            "incorrect_hint": "❌ The hint explains that a verb is needed. While option B adds a verb, option C is a more concise and direct correction of the fragment."
+        },
+        "followUpQuestion": "What part of the original fragment is missing?",
+        "followUpOptions": [
+            "A) A subject",
+            "B) A main verb",
+            "C) A complete thought",
+            "D) B and C are both missing"
+        ],
+        "followUpAnswer": "D"
+    },
+    {
+        "id": "q13",
+        "section": 5,
+        "question": "Which of the following is a run-on sentence?",
+        "options": [
+            "A) The new policy was a complete success, it increased employee morale and productivity.",
+            "B) After the thunderstorm had passed, the sky was a brilliant, cloudless blue.",
+            "C) The committee debated the proposal for hours, but they could not reach a consensus.",
+            "D) The speaker's argument was compelling; it swayed even the most skeptical members of the audience."
+        ],
+        "correctAnswer": "A",
+        "hint": "A run-on sentence incorrectly joins two independent clauses (complete sentences). A comma splice is a type of run-on sentence.",
+        "feedback": {
+            "correct_no_hint": "✅ Correct! Option A is a run-on sentence (specifically, a comma splice) because two independent clauses are joined by only a comma.",
+            "correct_hint": "✅ The hint helped you. Option A has two complete sentences joined only by a comma, which is an error.",
+            "incorrect_no_hint": "❌ Remember that a run-on sentence improperly joins two independent clauses. The other options are grammatically correct.",
+            "incorrect_hint": "❌ The hint explains that a run-on improperly joins two complete sentences. Only A does this by using a comma alone."
+        },
+        "followUpQuestion": "What is the specific error in option A?",
+        "followUpOptions": [
+            "A) It lacks a subject",
+            "B) It uses a comma to join two independent clauses",
+            "C) It has no punctuation",
+            "D) It is a dependent clause"
+        ],
+        "followUpAnswer": "B"
+    },
+    {
+        "id": "q14",
+        "section": 5,
+        "question": "The following is a run-on sentence: The intricate calculations were difficult, the students, however, managed to solve the problem before the deadline. Which of the following is the most effective way to correct this run-on sentence?",
+        "options": [
+            "A) The intricate calculations were difficult, but the students, however, managed to solve the problem before the deadline.",
+            "B) The intricate calculations were difficult; the students, however, managed to solve the problem before the deadline.",
+            "C) The intricate calculations were difficult the students, however, managed to solve the problem before the deadline.",
+            "D) The intricate calculations were difficult, the students managed to solve the problem before the deadline."
+        ],
+        "correctAnswer": "B",
+        "hint": "A semicolon is used to join two independent clauses that are closely related in meaning.",
+        "feedback": {
+            "correct_no_hint": "✅ Correct! The semicolon in option B is the most effective way to connect two independent clauses linked by a conjunctive adverb like 'however.'",
+            "correct_hint": "✅ Great use of the hint! A semicolon correctly joins the two complete thoughts in this case.",
+            "incorrect_no_hint": "❌ The original is a comma splice. A comma cannot join two independent clauses. A semicolon is needed here.",
+            "incorrect_hint": "❌ The hint explains that a semicolon joins two independent clauses. Option B correctly uses a semicolon to fix the error."
+        },
+        "followUpQuestion": "Why is a semicolon a correct choice to fix this run-on sentence?",
+        "followUpOptions": [
+            "A) It creates a pause",
+            "B) It joins two independent clauses",
+            "C) It shows a cause-and-effect relationship",
+            "D) It is the only punctuation that can be used with 'however'"
+        ],
+        "followUpAnswer": "B"
+    },
+    {
+        "id": "q15",
+        "section": 5,
+        "question": "Which of the following is a sentence fragment?",
+        "options": [
+            "A) While the sun set over the horizon, casting long shadows across the valley.",
+            "B) The sun set over the horizon, casting long shadows across the valley.",
+            "C) The sun set, and it cast long shadows across the valley.",
+            "D) The sun's setting over the horizon cast long shadows across the valley."
+        ],
+        "correctAnswer": "A",
+        "hint": "A dependent clause is a sentence fragment. It begins with a word like 'while,' 'because,' or 'since' and cannot stand alone.",
+        "feedback": {
+            "correct_no_hint": "✅ Correct! Option A begins with the subordinating conjunction 'While,' making it a dependent clause (fragment).",
+            "correct_hint": "✅ Great use of the hint! The word 'While' signals that the clause is dependent and cannot be a complete sentence by itself.",
+            "incorrect_no_hint": "❌ Remember that a sentence fragment is an incomplete thought. Only option A is a dependent clause that cannot stand alone.",
+            "incorrect_hint": "❌ The hint explains that 'While' makes the sentence a dependent clause. That's why it's a fragment."
+        },
+        "followUpQuestion": "What makes option A a fragment?",
+        "followUpOptions": [
+            "A) It has no subject",
+            "B) It has no verb",
+            "C) It begins with a subordinating conjunction",
+            "D) It is too long to be a sentence"
+        ],
+        "followUpAnswer": "C"
+    },
+    {
+        "id": "q16",
+        "section": 5,
+        "question": "The scientist's discovery was groundbreaking, it opened up entirely new fields of research. The sentence above contains a punctuation error. Which of the following is the best way to correct it?",
+        "options": [
+            "A) The scientist's discovery was groundbreaking, and it opened up entirely new fields of research.",
+            "B) The scientist's discovery was groundbreaking; it opened up entirely new fields of research.",
+            "C) The scientist's discovery was groundbreaking. It opened up entirely new fields of research.",
+            "D) All of the above are correct."
+        ],
+        "correctAnswer": "D",
+        "hint": "A comma splice (a type of run-on) can be fixed in multiple ways: with a semicolon, a period, or a coordinating conjunction (like 'and') preceded by a comma.",
+        "feedback": {
+            "correct_no_hint": "✅ Correct! The original sentence is a comma splice, and all three options provide a valid way to correct it.",
+            "correct_hint": "✅ You used the hint perfectly! All three options are grammatically sound ways to fix a comma splice.",
+            "incorrect_no_hint": "❌ The original sentence has a comma splice. All three options are grammatically correct ways to fix it. Only one of these options captures that fact.",
+            "incorrect_hint": "❌ The hint explains that there are multiple ways to fix a comma splice. Look at options A, B, and C again to see if they all work."
+        },
+        "followUpQuestion": "What is the grammatical error in the original sentence?",
+        "followUpOptions": [
+            "A) It is a sentence fragment",
+            "B) It is a run-on sentence",
+            "C) It is a comma splice",
+            "D) B and C are both correct"
+        ],
+        "followUpAnswer": "D"
+    },
+    {
+        "id": "q17",
+        "section": 5,
+        "question": "The committee’s findings were clear, the budget needed to be reallocated, in fact the committee recommended a complete overhaul of the financial structure. Which of the following is the most concise and effective way to correct this run-on sentence?",
+        "options": [
+            "A) The committee's findings were clear: the budget needed to be reallocated, in fact, the committee recommended a complete overhaul of the financial structure.",
+            "B) The committee's findings were clear: the budget needed to be reallocated, and a complete overhaul of the financial structure was recommended.",
+            "C) The committee’s findings were clear, the budget needed to be reallocated. In fact, a complete overhaul of the financial structure was recommended.",
+            "D) The committee's findings were clear; in fact, the committee recommended a complete overhaul of the financial structure, and the budget needed to be reallocated."
+        ],
+        "correctAnswer": "B",
+        "hint": "Look for the option that combines the two ideas (reallocation and overhaul) most efficiently and grammatically.",
+        "feedback": {
+            "correct_no_hint": "✅ Correct! Option B effectively corrects the run-on sentence by using a colon and then combining the two related ideas concisely.",
+            "correct_hint": "✅ Great use of the hint! Option B is the most concise and grammatically sound correction of the long run-on sentence.",
+            "incorrect_no_hint": "❌ The original is a long run-on. Look for the option that not only fixes the grammar but also combines the ideas concisely.",
+            "incorrect_hint": "❌ The hint suggests you look for the most concise option. Options A, C, and D are wordy or grammatically flawed. Option B is the best choice."
+        },
+        "followUpQuestion": "How does a colon correctly fix the sentence?",
+        "followUpOptions": [
+            "A) It joins two independent clauses",
+            "B) It introduces an explanation or elaboration",
+            "C) It adds a pause to the sentence",
+            "D) It is used to connect a subject to a verb"
+        ],
+        "followUpAnswer": "B"
+    },
+    {
+        "id": "q18",
+        "section": 5,
+        "question": "The following text is an excerpt from a student's essay: Many different cultures have used spices for centuries. Not only to flavor food but also for medicinal purposes. Which revision correctly combines the sentences into one complete sentence?",
+        "options": [
+            "A) Many different cultures have used spices for centuries not only to flavor food but also for medicinal purposes.",
+            "B) Many different cultures have used spices for centuries, not only to flavor food, but also for medicinal purposes.",
+            "C) Many different cultures have used spices for centuries; not only to flavor food but also for medicinal purposes.",
+            "D) Many different cultures have used spices for centuries. Not only to flavor food, but also for medicinal purposes."
+        ],
+        "correctAnswer": "A",
+        "hint": "The second 'sentence' is a fragment that should be attached to the first sentence. Commas are not needed because the phrase is essential to the meaning.",
+        "feedback": {
+            "correct_no_hint": "✅ Correct! Option A correctly joins the fragment to the independent clause without unnecessary punctuation.",
+            "correct_hint": "✅ Good use of the hint! You correctly identified that the second part is a phrase that should be attached to the first sentence.",
+            "incorrect_no_hint": "❌ The second part is a fragment that needs to be attached to the main sentence. Option A does this correctly and concisely.",
+            "incorrect_hint": "❌ The hint explains that a comma is not needed to attach the phrase to the main sentence. Option A is the correct and most concise choice."
+        },
+        "followUpQuestion": "Why is the second sentence in the original text a fragment?",
+        "followUpOptions": [
+            "A) It has no subject or verb",
+            "B) It starts with a negative word",
+            "C) It is a dependent clause",
+            "D) It is a participial phrase"
+        ],
+        "followUpAnswer": "A"
+    },
+    {
+        "id": "q19",
+        "section": 5,
+        "question": "Which choice creates a complete sentence?",
+        "options": [
+            "A) Because of the unexpected snowstorm that closed down all major highways.",
+            "B) A new species of beetle, discovered deep in the rainforest of Costa Rica.",
+            "C) Having studied the complex data for months, the research team finally presented their findings.",
+            "D) The study's results, which were both surprising and significant."
+        ],
+        "correctAnswer": "C",
+        "hint": "Look for the option that contains both a subject and a verb that can stand alone as a complete thought.",
+        "feedback": {
+            "correct_no_hint": "✅ Correct! Option C contains the subject 'the research team' and the verb 'presented.'",
+            "correct_hint": "✅ Good use of the hint! Options A, B, and D are all fragments because they lack a main subject/verb combination that forms a complete thought.",
+            "incorrect_no_hint": "❌ That is a fragment. Only option C has a subject and a verb that form a complete sentence.",
+            "incorrect_hint": "❌ The hint reminds you to look for a complete subject-verb combination. 'The research team' and 'presented' are the subject and verb in option C."
+        },
+        "followUpQuestion": "What grammatical element is missing from options A, B, and D?",
+        "followUpOptions": [
+            "A) A subject",
+            "B) A verb",
+            "C) Both a subject and a verb",
+            "D) A complete thought"
+        ],
+        "followUpAnswer": "D"
+    },
+    {
+        "id": "q20",
+        "section": 5,
+        "question": "The following is a run-on sentence: The government has invested heavily in renewable energy, it hopes to reduce the country’s reliance on fossil fuels. Which of the following options most effectively corrects this sentence?",
+        "options": [
+            "A) The government has invested heavily in renewable energy; it hopes to reduce the country’s reliance on fossil fuels.",
+            "B) The government has invested heavily in renewable energy, and it hopes to reduce the country’s reliance on fossil fuels.",
+            "C) The government has invested heavily in renewable energy because it hopes to reduce the country's reliance on fossil fuels.",
+            "D) All of the above are effective corrections."
+        ],
+        "correctAnswer": "D",
+        "hint": "A run-on sentence can be corrected in several ways: with a semicolon, a period, a comma + a coordinating conjunction, or a subordinating conjunction.",
+        "feedback": {
+            "correct_no_hint": "✅ Correct! The original is a comma splice, and options A, B, and C are all grammatically sound and effective ways to fix it.",
+            "correct_hint": "✅ Great use of the hint! You correctly identified that all three options are valid fixes for the run-on sentence.",
+            "incorrect_no_hint": "❌ The original is a comma splice. Look closely—all three options are actually grammatically correct ways to fix it.",
+            "incorrect_hint": "❌ The hint explains that all three options represent valid ways to fix a run-on sentence. Be careful to consider all possibilities."
+        },
+        "followUpQuestion": "What type of clause is 'because it hopes to reduce the country's reliance on fossil fuels'?",
+        "followUpOptions": [
+            "A) Independent clause",
+            "B) Dependent clause",
+            "C) Prepositional phrase",
+            "D) Appositive phrase"
+        ],
+        "followUpAnswer": "B"
+    },
+    {
+        "id": "q21",
+        "section": 5,
+        "question": "In a new study, researchers found that when a person consistently practices mindfulness, ________ experiences a significant reduction in stress levels.",
+        "options": [
+            "A) they",
+            "B) he or she",
+            "C) it",
+            "D) one"
+        ],
+        "correctAnswer": "B",
+        "hint": "The antecedent 'a person' is singular. In formal writing, you must use a singular pronoun to refer to it.",
+        "feedback": {
+            "correct_no_hint": "✅ Correct! The antecedent 'a person' is singular, so the formal singular pronoun 'he or she' is the correct choice.",
+            "correct_hint": "✅ Good use of the hint! You correctly identified the singular antecedent and chose the appropriate singular pronoun.",
+            "incorrect_no_hint": "❌ 'A person' is singular, so a singular pronoun is needed. 'They' is plural. The correct formal pronoun is 'he or she.'",
+            "incorrect_hint": "❌ The hint reminds you that 'a person' is singular. A plural pronoun like 'they' does not agree with it."
+        },
+        "followUpQuestion": "What is the antecedent of the pronoun in this sentence?",
+        "followUpOptions": [
+            "A) researchers",
+            "B) a person",
+            "C) mindfulness",
+            "D) a study"
+        ],
+        "followUpAnswer": "B"
+    },
+    {
+        "id": "q22",
+        "section": 5,
+        "question": "The marketing team, despite its initial success, was unable to maintain the momentum, and eventually ________ had to reevaluate its entire strategy.",
+        "options": [
+            "A) they",
+            "B) it",
+            "C) them",
+            "D) one"
+        ],
+        "correctAnswer": "B",
+        "hint": "'The marketing team' is a collective noun acting as a single, unified entity.",
+        "feedback": {
+            "correct_no_hint": "✅ Correct! 'The marketing team' is a collective noun acting as a single unit, so the singular pronoun 'it' is the correct choice.",
+            "correct_hint": "✅ Good use of the hint! The team is acting as one entity, so the singular pronoun 'it' is appropriate.",
+            "incorrect_no_no_hint": "❌ 'The marketing team' is treated as a single entity here. A plural pronoun like 'they' is incorrect.",
+            "incorrect_hint": "❌ The hint explains that the team is acting as a single unit. Therefore, a singular pronoun like 'it' is required."
+        },
+        "followUpQuestion": "Why is 'it' the correct pronoun?",
+        "followUpOptions": [
+            "A) It refers to the momentum",
+            "B) 'Team' is a singular noun",
+            "C) 'Marketing' is an adjective",
+            "D) It is a collective noun acting as a single unit"
+        ],
+        "followUpAnswer": "D"
+    },
+    {
+        "id": "q23",
+        "section": 5,
+        "question": "Although each of the ancient scrolls was painstakingly preserved by the museum's curators, ________ remained too fragile to be handled without the use of protective gloves.",
+        "options": [
+            "A) they",
+            "B) it",
+            "C) them",
+            "D) these"
+        ],
+        "correctAnswer": "B",
+        "hint": "The word 'each' is a singular indefinite pronoun, even though it refers to a group of items.",
+        "feedback": {
+            "correct_no_hint": "✅ Correct! The subject 'each' is singular, so the singular pronoun 'it' is the right choice.",
+            "correct_hint": "✅ The hint helped you see that 'each' is a singular pronoun, requiring the singular pronoun 'it.'",
+            "incorrect_no_hint": "❌ 'Each' is a singular pronoun. The plural pronouns 'they' and 'them' are incorrect.",
+            "incorrect_hint": "❌ Remember the hint: the word 'each' is always singular. You need to use a singular pronoun like 'it.'"
+        },
+        "followUpQuestion": "What is the pronoun's antecedent?",
+        "followUpOptions": [
+            "A) ancient scrolls",
+            "B) curators",
+            "C) each",
+            "D) protective gloves"
+        ],
+        "followUpAnswer": "C"
+    },
+    {
+        "id": "q24",
+        "section": 5,
+        "question": "Neither the manager nor the employees were happy with the new safety protocol, as ________ felt the changes would slow down productivity.",
+        "options": [
+            "A) he or she",
+            "B) they",
+            "C) it",
+            "D) them"
+        ],
+        "correctAnswer": "B",
+        "hint": "When 'nor' connects a singular and a plural subject, the pronoun agrees with the subject closest to it.",
+        "feedback": {
+            "correct_no_hint": "✅ Correct! The pronoun agrees with the closest antecedent, 'employees,' which is plural, so 'they' is the correct choice.",
+            "correct_hint": "✅ Great use of the hint! You correctly identified the closest antecedent and matched it with the plural pronoun.",
+            "incorrect_no_hint": "❌ The pronoun should agree with the closest noun, 'employees,' which is plural. Therefore, 'they' is the correct pronoun.",
+            "incorrect_hint": "❌ The hint reminds you to check the closest noun. Since 'employees' is plural, the pronoun must be 'they.'"
+        },
+        "followUpQuestion": "Why is 'they' the correct pronoun in this context?",
+        "followUpOptions": [
+            "A) 'Neither' makes it plural",
+            "B) The pronoun agrees with the closer noun, 'employees'",
+            "C) The manager is included",
+            "D) 'Neither' is always plural"
+        ],
+        "followUpAnswer": "B"
+    },
+    {
+        "id": "q25",
+        "section": 5,
+        "question": "When the committee, after hours of deliberation, finally presented ________ findings, the entire room was surprised by the unexpected conclusion.",
+        "options": [
+            "A) its",
+            "B) their",
+            "C) them",
+            "D) it's"
+        ],
+        "correctAnswer": "A",
+        "hint": "The pronoun refers to 'the committee,' a collective noun acting as a single, unified body.",
+        "feedback": {
+            "correct_no_hint": "✅ Correct! The committee is acting as one unit, so the singular possessive pronoun 'its' is the right choice.",
+            "correct_hint": "✅ Good job using the hint! The committee is presented as a single entity, not as individual members.",
+            "incorrect_no_hint": "❌ 'Committee' is a collective noun. It takes a singular pronoun when it is acting as a single body. The correct choice is 'its.'",
+            "incorrect_hint": "❌ The hint explains that 'committee' is a single body. You need to use the singular possessive pronoun 'its.'"
+        },
+        "followUpQuestion": "In this sentence, how is the committee acting?",
+        "followUpOptions": [
+            "A) As a group of individuals",
+            "B) As a single, unified body",
+            "C) As an inanimate object",
+            "D) As a plural entity"
+        ],
+        "followUpAnswer": "B"
+    },
+    {
+        "id": "q26",
+        "section": 5,
+        "question": "A common misconception about the woolly mammoth is that ________ only lived in cold, icy environments, but fossil records show that some populations also thrived in temperate climates.",
+        "options": [
+            "A) they",
+            "B) he or she",
+            "C) it",
+            "D) those"
+        ],
+        "correctAnswer": "C",
+        "hint": "The antecedent 'the woolly mammoth' is a singular noun referring to a species.",
+        "feedback": {
+            "correct_no_hint": "✅ Correct! The antecedent 'the woolly mammoth' is singular, so the singular pronoun 'it' is the correct choice.",
+            "correct_hint": "✅ The hint helped you see that 'the woolly mammoth' is singular and requires a singular pronoun.",
+            "incorrect_no_hint": "❌ The antecedent 'the woolly mammoth' is singular. 'They' and 'those' are plural. The correct pronoun is 'it.'",
+            "incorrect_hint": "❌ The hint reminds you that the subject 'the woolly mammoth' is singular. You must use the singular pronoun 'it.'"
+        },
+        "followUpQuestion": "What is the antecedent of the pronoun?",
+        "followUpOptions": [
+            "A) woolly mammoth",
+            "B) misconception",
+            "C) fossil records",
+            "D) populations"
+        ],
+        "followUpAnswer": "A"
+    },
+    {
+        "id": "q27",
+        "section": 5,
+        "question": "The group of students, after a lively debate, decided to donate ________ fundraising money to the local animal shelter.",
+        "options": [
+            "A) their",
+            "B) its",
+            "C) it's",
+            "D) them"
+        ],
+        "correctAnswer": "A",
+        "hint": "The context implies that the individual members of the group are acting separately by contributing their own money.",
+        "feedback": {
+            "correct_no_hint": "✅ Correct! The context suggests that the individual students were donating, so the plural pronoun 'their' is the right choice.",
+            "correct_hint": "✅ Good job! The hint helped you see that the students were acting individually, not as a single unit.",
+            "incorrect_no_hint": "❌ The context of donating money suggests the individual students' contributions. The pronoun should be 'their,' not 'its.'",
+            "incorrect_hint": "❌ The hint explains that the group is acting as individuals in this case. Therefore, the plural pronoun 'their' is required."
+        },
+        "followUpQuestion": "Why is 'their' the correct pronoun in this case?",
+        "followUpOptions": [
+            "A) 'Group' is a plural noun",
+            "B) The students were acting as individuals",
+            "C) It agrees with 'debate'",
+            "D) 'Group' is a collective noun acting as a single unit"
+        ],
+        "followUpAnswer": "B"
+    },
+    {
+        "id": "q28",
+        "section": 5,
+        "question": "Anyone who wishes to participate in the competitive debate tournament must submit ________ registration form to the office by Friday.",
+        "options": [
+            "A) their",
+            "B) his or her",
+            "C) them",
+            "D) one's"
+        ],
+        "correctAnswer": "B",
+        "hint": "Indefinite pronouns like 'anyone,' 'everyone,' and 'each' are singular.",
+        "feedback": {
+            "correct_no_hint": "✅ Correct! 'Anyone' is a singular indefinite pronoun, so the singular 'his or her' is the right choice.",
+            "correct_hint": "✅ The hint helped you see that 'anyone' is singular, so a singular pronoun is needed.",
+            "incorrect_no_hint": "❌ 'Anyone' is singular, so the pronoun must be singular. 'Their' and 'them' are plural. The correct choice is 'his or her.'",
+            "incorrect_hint": "❌ The hint reminds you that 'anyone' is a singular pronoun. The correct choice is the singular 'his or her.'"
+        },
+        "followUpQuestion": "What kind of pronoun is 'anyone'?",
+        "followUpOptions": [
+            "A) Reflexive pronoun",
+            "B) Indefinite pronoun",
+            "C) Possessive pronoun",
+            "D) Demonstrative pronoun"
+        ],
+        "followUpAnswer": "B"
+    },
+    {
+        "id": "q29",
+        "section": 5,
+        "question": "The archeological team was thrilled with the discovery of the lost city; ________ celebrated by toasting to their success with sparkling cider.",
+        "options": [
+            "A) it",
+            "B) he or she",
+            "C) them",
+            "D) they"
+        ],
+        "correctAnswer": "D",
+        "hint": "The context of 'celebrated by toasting' suggests that the members of the team are acting as individuals.",
+        "feedback": {
+            "correct_no_hint": "✅ Correct! The context of the sentence shows the individual members of the team acting, so the plural pronoun 'they' is correct.",
+            "correct_hint": "✅ Great use of the hint! You correctly inferred that the team was acting as individuals, not as a single unit.",
+            "incorrect_no_hint": "❌ The 'celebrating' refers to the individual members of the team, so the plural pronoun 'they' is the right choice.",
+            "incorrect_hint": "❌ The hint tells you that the team is acting as individuals here. The plural pronoun 'they' is required."
+        },
+        "followUpQuestion": "Why is 'they' the correct pronoun?",
+        "followUpOptions": [
+            "A) The subject is 'the lost city'",
+            "B) The team is being treated as a group of individuals",
+            "C) 'Team' is always a plural noun",
+            "D) It agrees with 'success'"
+        ],
+        "followUpAnswer": "B"
+    },
+    {
+        "id": "q30",
+        "section": 5,
+        "question": "The company, in a move to increase employee satisfaction, announced that ________ would be offering a new flexible work schedule starting next month.",
+        "options": [
+            "A) they",
+            "B) it",
+            "C) its",
+            "D) one"
+        ],
+        "correctAnswer": "B",
+        "hint": "The pronoun refers to 'The company,' a collective noun acting as a single, unified entity.",
+        "feedback": {
+            "correct_no_hint": "✅ Correct! The company is acting as a single body, so the singular pronoun 'it' is the correct choice.",
+            "correct_hint": "✅ The hint helped you see that 'the company' is a single entity, requiring a singular pronoun.",
+            "incorrect_no_hint": "❌ 'The company' is treated as a single unit making a decision. The correct pronoun is 'it,' not 'they.'",
+            "incorrect_hint": "❌ The hint explains that 'the company' is a single body. You need to use the singular pronoun 'it.'"
+        },
+        "followUpQuestion": "In this sentence, how is the company being treated?",
+        "followUpOptions": [
+            "A) As a plural entity",
+            "B) As a group of individuals",
+            "C) As a single, unified body",
+            "D) As an uncountable noun"
+        ],
+        "followUpAnswer": "C"
+    },
+    {
+        "id": "q31",
+        "section": 5,
+        "question": "While my friends ___ the latest blockbuster film, I will be finishing my book report for tomorrow.",
+        "options": [
+            "A) were discussing",
+            "B) are discussing",
+            "C) discussed",
+            "D) have discussed"
+        ],
+        "correctAnswer": "B",
+        "hint": "The first clause must be in a tense that logically aligns with the future tense of the second clause ('I will be finishing').",
+        "feedback": {
+            "correct_no_hint": "✅ Correct! The future continuous tense of the second clause requires a present continuous tense in the first clause to create a logical sequence of events.",
+            "correct_hint": "✅ Great use of the hint! 'Are discussing' is in the present continuous, which logically pairs with the future action.",
+            "incorrect_no_hint": "❌ The first clause needs to be in a present tense to logically connect with the future tense of the second. The correct tense is 'are discussing.'",
+            "incorrect_hint": "❌ The hint explains the need for a logical tense relationship. The first action is happening now, while the second will happen in the future."
+        },
+        "followUpQuestion": "What tense is 'will be finishing'?",
+        "followUpOptions": [
+            "A) Simple future",
+            "B) Future perfect",
+            "C) Future continuous",
+            "D) Present continuous"
+        ],
+        "followUpAnswer": "C"
+    },
+    {
+        "id": "q32",
+        "section": 5,
+        "question": "By the time the final witness testified, the jury ___ already reached a decision regarding the defendant's innocence.",
+        "options": [
+            "A) had",
+            "B) have",
+            "C) will have",
+            "D) has"
+        ],
+        "correctAnswer": "A",
+        "hint": "The sentence describes two past actions. The past perfect tense is used for the action that happened first.",
+        "feedback": {
+            "correct_no_hint": "✅ Correct! The past perfect tense ('had reached') is correctly used for the action that was completed before another past action ('testified').",
+            "correct_hint": "✅ Good job! The hint confirms that the past perfect tense is the right choice for the earlier action in the past.",
+            "incorrect_no_hint": "❌ The jury reaching a decision happened before the witness testified. The past perfect tense 'had' is required to show the earlier past action.",
+            "incorrect_hint": "❌ The hint explains that the past perfect tense is needed. 'Had already reached' is the correct form."
+        },
+        "followUpQuestion": "What is the purpose of the past perfect tense in this sentence?",
+        "followUpOptions": [
+            "A) To show a future action",
+            "B) To show a past action that happened before another past action",
+            "C) To show a hypothetical situation",
+            "D) To show an ongoing action in the past"
+        ],
+        "followUpAnswer": "B"
+    },
+    {
+        "id": "q33",
+        "section": 5,
+        "question": "Although many tourists believed that the ancient ruins were entirely fictional, historical records now ___ their existence.",
+        "options": [
+            "A) proves",
+            "B) will prove",
+            "C) prove",
+            "D) proved"
+        ],
+        "correctAnswer": "C",
+        "hint": "The subject 'historical records' is plural. The verb must agree with this plural subject.",
+        "feedback": {
+            "correct_no_hint": "✅ Correct! 'Historical records' is a plural subject, so the verb must be the plural form 'prove.'",
+            "correct_hint": "✅ The hint helped you remember that plural subjects take plural verbs in the simple present tense.",
+            "incorrect_no_hint": "❌ The subject 'historical records' is plural. The verb 'proves' is singular. The correct verb is 'prove.'",
+            "incorrect_hint": "❌ The hint reminds you that 'historical records' is plural. You must use the plural form of the verb, 'prove.'"
+        },
+        "followUpQuestion": "What is the subject of the second clause?",
+        "followUpOptions": [
+            "A) tourists",
+            "B) ruins",
+            "C) historical records",
+            "D) existence"
+        ],
+        "followUpAnswer": "C"
+    },
+    {
+        "id": "q34",
+        "section": 5,
+        "question": "Since the company introduced its new line of products, it ___ overwhelmingly positive reviews from customers.",
+        "options": [
+            "A) was receiving",
+            "B) has been receiving",
+            "C) has introduced",
+            "D) will receive"
+        ],
+        "correctAnswer": "B",
+        "hint": "The present perfect continuous tense is used to describe an action that started in the past and is still ongoing.",
+        "feedback": {
+            "correct_no_hint": "✅ Correct! 'Introduced' correctly sets a past time, and 'has been receiving' correctly shows an action that started then and continues to the present.",
+            "correct_hint": "✅ The hint explains the present perfect continuous tense. This is the correct tense to show an action that began in the past and continues to the present.",
+            "incorrect_no_hint": "❌ The second part of the sentence describes an ongoing action. The present perfect continuous, 'has been receiving,' is the correct tense.",
+            "incorrect_hint": "❌ The hint explains the function of the present perfect continuous tense. The correct form is 'has been receiving.'"
+        },
+        "followUpQuestion": "What tense is 'has been receiving'?",
+        "followUpOptions": [
+            "A) Simple past",
+            "B) Simple present",
+            "C) Present perfect",
+            "D) Present perfect continuous"
+        ],
+        "followUpAnswer": "D"
+    },
+    {
+        "id": "q35",
+        "section": 5,
+        "question": "Researchers predict that by the year 2030, they ___ a method to reverse the effects of aging.",
+        "options": [
+            "A) will discover",
+            "B) will be discovering",
+            "C) will have discovered",
+            "D) have discovered"
+        ],
+        "correctAnswer": "C",
+        "hint": "Use the future perfect tense for an action that will be completed by a specific time in the future.",
+        "feedback": {
+            "correct_no_hint": "✅ Correct! The phrase 'by the year 2030' requires the future perfect tense 'will have discovered.'",
+            "correct_hint": "✅ Great use of the hint! The future perfect tense is perfect for expressing a completed action before a future deadline.",
+            "incorrect_no_hint": "❌ 'By the year 2030' indicates a completed future action. The correct tense is the future perfect, 'will have discovered.'",
+            "incorrect_hint": "❌ The hint explains that the future perfect tense is needed. 'Will have discovered' is the correct form."
+        },
+        "followUpQuestion": "What tense is used to describe an action that will be completed by a specific point in the future?",
+        "followUpOptions": [
+            "A) Future continuous",
+            "B) Simple future",
+            "C) Future perfect",
+            "D) Future perfect continuous"
+        ],
+        "followUpAnswer": "C"
+    },
+    {
+        "id": "q36",
+        "section": 5,
+        "question": "The classic film, which ___ in 1942, still resonates with audiences around the world.",
+        "options": [
+            "A) was releasing",
+            "B) released",
+            "C) was released",
+            "D) has released"
+        ],
+        "correctAnswer": "C",
+        "hint": "The film was the recipient of the action 'released.' This requires the passive voice.",
+        "feedback": {
+            "correct_no_hint": "✅ Correct! The passive voice form 'was released' is needed to show that the film was the object of the action.",
+            "correct_hint": "✅ The hint guided you to the passive voice. The simple past passive 'was released' is the correct choice.",
+            "incorrect_no_hint": "❌ The film was released by someone, so the passive voice is needed. 'Was releasing' is active. The correct form is 'was released.'",
+            "incorrect_hint": "❌ The hint tells you that the passive voice is needed. 'Was released' is the correct passive form for a completed past action."
+        },
+        "followUpQuestion": "Why is the passive voice required for the verb?",
+        "followUpOptions": [
+            "A) The film is the subject of the action",
+            "B) The film is the recipient of the action",
+            "C) The action happened in the past",
+            "D) The verb is in the present tense"
+        ],
+        "followUpAnswer": "B"
+    },
+    {
+        "id": "q37",
+        "section": 5,
+        "question": "The new intern not only demonstrates a strong work ethic, but also ___ the team with several difficult projects.",
+        "options": [
+            "A) had helped",
+            "B) demonstrated",
+            "C) helps",
+            "D) has demonstrated"
+        ],
+        "correctAnswer": "C",
+        "hint": "Verbs in a 'not only... but also...' construction must be in the same tense (parallel structure).",
+        "feedback": {
+            "correct_no_hint": "✅ Correct! 'Demonstrates' and 'helps' are both in the simple present tense, creating the required parallel structure.",
+            "correct_hint": "✅ The hint explains parallel structure. The verbs 'demonstrates' and 'helps' match correctly.",
+            "incorrect_no_hint": "❌ The verbs in this construction must be parallel. 'Demonstrates' is present tense, so the second verb must be 'helps.'",
+            "incorrect_hint": "❌ The hint reminds you to match the verbs. 'Demonstrates' is present tense, so 'helps' is the correct parallel verb."
+        },
+        "followUpQuestion": "What is the grammatical principle that requires both verbs to be in the same tense?",
+        "followUpOptions": [
+            "A) Subject-verb agreement",
+            "B) Pronoun agreement",
+            "C) Parallel structure",
+            "D) Subjunctive mood"
+        ],
+        "followUpAnswer": "C"
+    },
+    {
+        "id": "q38",
+        "section": 5,
+        "question": "If the board of directors ___ to approve the new policy, the company's financial standing would be much more secure.",
+        "options": [
+            "A) was",
+            "B) were",
+            "C) would",
+            "D) approves"
+        ],
+        "correctAnswer": "B",
+        "hint": "The subjunctive mood is used for hypothetical or unreal conditions. The correct form is 'if... were to approve'.",
+        "feedback": {
+            "correct_no_hint": "✅ Correct! This sentence uses the subjunctive mood for a hypothetical situation, and the correct form is 'were to approve.'",
+            "correct_hint": "✅ Great use of the hint! The subjunctive mood is correctly used for this hypothetical condition.",
+            "incorrect_no_hint": "❌ This is a hypothetical condition, so it requires the subjunctive mood. The correct form is 'were to approve,' not 'was to approve.'",
+            "incorrect_hint": "❌ The hint explains that the subjunctive mood is needed. The correct form is 'were to approve.'"
+        },
+        "followUpQuestion": "What does the subjunctive mood express in this sentence?",
+        "followUpOptions": [
+            "A) A command or request",
+            "B) A factual statement",
+            "C) A hypothetical or unreal condition",
+            "D) An action that has already happened"
+        ],
+        "followUpAnswer": "C"
+    },
+    {
+        "id": "q39",
+        "section": 5,
+        "question": "The sun ___ in the west, a fact that ___ true for billions of years.",
+        "options": [
+            "A) is setting, has been",
+            "B) sets, has been",
+            "C) is setting, is",
+            "D) sets, is"
+        ],
+        "correctAnswer": "D",
+        "hint": "A timeless or habitual fact should be expressed using the simple present tense.",
+        "feedback": {
+            "correct_no_hint": "✅ Correct! Both 'sets' and 'is true' use the simple present tense to describe timeless, habitual facts.",
+            "correct_hint": "✅ Good job using the hint! The simple present tense is correctly used for both of these general truths.",
+            "incorrect_no_hint": "❌ This sentence states two timeless truths. The simple present tense is required for both. The correct verbs are 'sets' and 'is true.'",
+            "incorrect_hint": "❌ The hint tells you to use the simple present for timeless facts. The correct verbs are 'sets' and 'is true.'"
+        },
+        "followUpQuestion": "What tense is used to describe a general or timeless truth?",
+        "followUpOptions": [
+            "A) Present continuous",
+            "B) Simple past",
+            "C) Simple present",
+            "D) Present perfect"
+        ],
+        "followUpAnswer": "C"
+    },
+    {
+        "id": "q40",
+        "section": 5,
+        "question": "The company ___ with low employee morale for years before it finally ___ a new wellness program.",
+        "options": [
+            "A) struggled, is implementing",
+            "B) struggled, implemented",
+            "C) had struggled, implemented",
+            "D) has struggled, implemented"
+        ],
+        "correctAnswer": "C",
+        "hint": "The past perfect tense is used for an action that happened before another action in the past.",
+        "feedback": {
+            "correct_no_hint": "✅ Correct! 'Had struggled' shows the action that happened first, and 'implemented' shows the action that happened later in the past.",
+            "correct_hint": "✅ The hint explains the past perfect tense. 'Had struggled' correctly describes the earlier past action.",
+            "incorrect_no_hint": "❌ Two past actions are described. The one that happened first ('struggled') should be in the past perfect ('had struggled'), while the second is in the simple past ('implemented').",
+            "incorrect_hint": "❌ The hint tells you that 'had struggled' is the correct tense for the action that happened first in the past."
+        },
+        "followUpQuestion": "What is the correct sequence of tenses for two completed past actions, where one happened before the other?",
+        "followUpOptions": [
+            "A) Simple past, simple past",
+            "B) Past perfect, simple past",
+            "C) Simple past, past perfect",
+            "D) Past continuous, simple past"
+        ],
+        "followUpAnswer": "B"
+    }
+]
